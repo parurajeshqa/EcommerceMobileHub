@@ -1,0 +1,1477 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="12" passed="0" failed="0" skipped="12">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-12-01T12:35:42 MST" name="Suite" finished-at="2026-12-01T12:35:43 MST" duration-ms="1336">
+    <groups>
+    </groups>
+    <test started-at="2026-12-01T12:35:42 MST" name="AndroidDevice1Test" finished-at="2026-12-01T12:35:43 MST" duration-ms="795">
+      <class name="testCases.ShopSelectingUnitedStates">
+        <test-method is-config="true" signature="ConfigureAppium(java.lang.String,java.lang.String)[pri:0, instance:testCases.ShopSelectingUnitedStates@59fd97a8]" started-at="2026-12-01T12:35:43 MST" name="ConfigureAppium" finished-at="2026-12-01T12:35:43 MST" duration-ms="160" status="FAIL">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[emulator-5556]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[8200]]>
+              </value>
+            </param>
+          </params>
+          <exception class="org.openqa.selenium.SessionNotCreatedException">
+            <message>
+              <![CDATA[Could not start a new session. Response code 500. Message: The application at '/Users/parumohan/Users/parumohan/eclipse-workspace/EcommerceMobileHub/src/test/resources/General-Store.apk' does not exist or is not accessible 
+Host info: host: 'MacBook-Pro.local', ip: 'fe80:0:0:0:cc9:a671:c4d:2258%en0'
+Build info: version: '4.54.0', revision: 'f37502c'
+System info: os.name: 'Mac OS X', os.arch: 'aarch64', os.version: '26.6.2', java.version: '25.0.4.1'
+Driver info: io.appium.java_client.android.AndroidDriver
+Command: [null, newSession {capabilities=[Capabilities {appium:app: Users/parumohan/eclipse-wor..., appium:automationName: UIAutomator2, appium:deviceName: emulator-5556, appium:systemPort: 8200, platformName: ANDROID}]}]
+Capabilities {appium:app: Users/parumohan/eclipse-wor..., appium:automationName: UIAutomator2, appium:deviceName: emulator-5556, appium:systemPort: 8200, platformName: ANDROID}]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.SessionNotCreatedException: Could not start a new session. Response code 500. Message: The application at '/Users/parumohan/Users/parumohan/eclipse-workspace/EcommerceMobileHub/src/test/resources/General-Store.apk' does not exist or is not accessible 
+Host info: host: 'MacBook-Pro.local', ip: 'fe80:0:0:0:cc9:a671:c4d:2258%en0'
+Build info: version: '4.54.0', revision: 'f37502c'
+System info: os.name: 'Mac OS X', os.arch: 'aarch64', os.version: '26.6.2', java.version: '25.0.4.1'
+Driver info: io.appium.java_client.android.AndroidDriver
+Command: [null, newSession {capabilities=[Capabilities {appium:app: Users/parumohan/eclipse-wor..., appium:automationName: UIAutomator2, appium:deviceName: emulator-5556, appium:systemPort: 8200, platformName: ANDROID}]}]
+Capabilities {appium:app: Users/parumohan/eclipse-wor..., appium:automationName: UIAutomator2, appium:deviceName: emulator-5556, appium:systemPort: 8200, platformName: ANDROID}
+at org.openqa.selenium.remote.ProtocolHandshake.createSession(ProtocolHandshake.java:115)
+at org.openqa.selenium.remote.ProtocolHandshake.createSession(ProtocolHandshake.java:76)
+at org.openqa.selenium.remote.ProtocolHandshake.createSession(ProtocolHandshake.java:62)
+at io.appium.java_client.remote.AppiumCommandExecutor.createSession(AppiumCommandExecutor.java:178)
+at io.appium.java_client.remote.AppiumCommandExecutor.execute(AppiumCommandExecutor.java:243)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:705)
+at io.appium.java_client.AppiumDriver.startSession(AppiumDriver.java:308)
+at org.openqa.selenium.remote.RemoteWebDriver.<init>(RemoteWebDriver.java:261)
+at org.openqa.selenium.remote.RemoteWebDriver.<init>(RemoteWebDriver.java:225)
+at io.appium.java_client.AppiumDriver.<init>(AppiumDriver.java:98)
+at io.appium.java_client.AppiumDriver.<init>(AppiumDriver.java:109)
+at io.appium.java_client.android.AndroidDriver.<init>(AndroidDriver.java:108)
+at testBase.BaseClass.ConfigureAppium(BaseClass.java:29)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
+at org.testng.internal.invokers.TestMethodWorker.invokeBeforeClassMethods(TestMethodWorker.java:188)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:545)
+at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:328)
+at org.testng.internal.thread.graph.TestNGFutureTask.run(TestNGFutureTask.java:22)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+at java.base/java.lang.Thread.run(Thread.java:1474)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.SessionNotCreatedException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ConfigureAppium -->
+        <test-method signature="ShopSelectingUnitedStatesTest()[pri:0, instance:testCases.ShopSelectingUnitedStates@59fd97a8]" started-at="2026-12-01T12:35:43 MST" name="ShopSelectingUnitedStatesTest" finished-at="2026-12-01T12:35:43 MST" duration-ms="0" status="SKIP">
+          <exception class="org.openqa.selenium.SessionNotCreatedException">
+            <message>
+              <![CDATA[Could not start a new session. Response code 500. Message: The application at '/Users/parumohan/Users/parumohan/eclipse-workspace/EcommerceMobileHub/src/test/resources/General-Store.apk' does not exist or is not accessible 
+Host info: host: 'MacBook-Pro.local', ip: 'fe80:0:0:0:cc9:a671:c4d:2258%en0'
+Build info: version: '4.54.0', revision: 'f37502c'
+System info: os.name: 'Mac OS X', os.arch: 'aarch64', os.version: '26.6.2', java.version: '25.0.4.1'
+Driver info: io.appium.java_client.android.AndroidDriver
+Command: [null, newSession {capabilities=[Capabilities {appium:app: Users/parumohan/eclipse-wor..., appium:automationName: UIAutomator2, appium:deviceName: emulator-5556, appium:systemPort: 8200, platformName: ANDROID}]}]
+Capabilities {appium:app: Users/parumohan/eclipse-wor..., appium:automationName: UIAutomator2, appium:deviceName: emulator-5556, appium:systemPort: 8200, platformName: ANDROID}]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.SessionNotCreatedException: Could not start a new session. Response code 500. Message: The application at '/Users/parumohan/Users/parumohan/eclipse-workspace/EcommerceMobileHub/src/test/resources/General-Store.apk' does not exist or is not accessible 
+Host info: host: 'MacBook-Pro.local', ip: 'fe80:0:0:0:cc9:a671:c4d:2258%en0'
+Build info: version: '4.54.0', revision: 'f37502c'
+System info: os.name: 'Mac OS X', os.arch: 'aarch64', os.version: '26.6.2', java.version: '25.0.4.1'
+Driver info: io.appium.java_client.android.AndroidDriver
+Command: [null, newSession {capabilities=[Capabilities {appium:app: Users/parumohan/eclipse-wor..., appium:automationName: UIAutomator2, appium:deviceName: emulator-5556, appium:systemPort: 8200, platformName: ANDROID}]}]
+Capabilities {appium:app: Users/parumohan/eclipse-wor..., appium:automationName: UIAutomator2, appium:deviceName: emulator-5556, appium:systemPort: 8200, platformName: ANDROID}
+at org.openqa.selenium.remote.ProtocolHandshake.createSession(ProtocolHandshake.java:115)
+at org.openqa.selenium.remote.ProtocolHandshake.createSession(ProtocolHandshake.java:76)
+at org.openqa.selenium.remote.ProtocolHandshake.createSession(ProtocolHandshake.java:62)
+at io.appium.java_client.remote.AppiumCommandExecutor.createSession(AppiumCommandExecutor.java:178)
+at io.appium.java_client.remote.AppiumCommandExecutor.execute(AppiumCommandExecutor.java:243)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:705)
+at io.appium.java_client.AppiumDriver.startSession(AppiumDriver.java:308)
+at org.openqa.selenium.remote.RemoteWebDriver.<init>(RemoteWebDriver.java:261)
+at org.openqa.selenium.remote.RemoteWebDriver.<init>(RemoteWebDriver.java:225)
+at io.appium.java_client.AppiumDriver.<init>(AppiumDriver.java:98)
+at io.appium.java_client.AppiumDriver.<init>(AppiumDriver.java:109)
+at io.appium.java_client.android.AndroidDriver.<init>(AndroidDriver.java:108)
+at testBase.BaseClass.ConfigureAppium(BaseClass.java:29)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
+at org.testng.internal.invokers.TestMethodWorker.invokeBeforeClassMethods(TestMethodWorker.java:188)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:545)
+at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:328)
+at org.testng.internal.thread.graph.TestNGFutureTask.run(TestNGFutureTask.java:22)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+at java.base/java.lang.Thread.run(Thread.java:1474)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.SessionNotCreatedException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ShopSelectingUnitedStatesTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.ShopSelectingUnitedStates@59fd97a8]" started-at="2026-12-01T12:35:43 MST" name="tearDown" finished-at="2026-12-01T12:35:43 MST" duration-ms="0" status="SKIP">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testCases.ShopSelectingUnitedStates -->
+      <class name="testCases.TermsAndConditions">
+        <test-method is-config="true" signature="ConfigureAppium(java.lang.String,java.lang.String)[pri:0, instance:testCases.TermsAndConditions@795cd85e]" started-at="2026-12-01T12:35:43 MST" name="ConfigureAppium" finished-at="2026-12-01T12:35:43 MST" duration-ms="168" status="FAIL">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[emulator-5556]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[8200]]>
+              </value>
+            </param>
+          </params>
+          <exception class="org.openqa.selenium.SessionNotCreatedException">
+            <message>
+              <![CDATA[Could not start a new session. Response code 500. Message: The application at '/Users/parumohan/Users/parumohan/eclipse-workspace/EcommerceMobileHub/src/test/resources/General-Store.apk' does not exist or is not accessible 
+Host info: host: 'MacBook-Pro.local', ip: 'fe80:0:0:0:cc9:a671:c4d:2258%en0'
+Build info: version: '4.54.0', revision: 'f37502c'
+System info: os.name: 'Mac OS X', os.arch: 'aarch64', os.version: '26.6.2', java.version: '25.0.4.1'
+Driver info: io.appium.java_client.android.AndroidDriver
+Command: [null, newSession {capabilities=[Capabilities {appium:app: Users/parumohan/eclipse-wor..., appium:automationName: UIAutomator2, appium:deviceName: emulator-5556, appium:systemPort: 8200, platformName: ANDROID}]}]
+Capabilities {appium:app: Users/parumohan/eclipse-wor..., appium:automationName: UIAutomator2, appium:deviceName: emulator-5556, appium:systemPort: 8200, platformName: ANDROID}]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.SessionNotCreatedException: Could not start a new session. Response code 500. Message: The application at '/Users/parumohan/Users/parumohan/eclipse-workspace/EcommerceMobileHub/src/test/resources/General-Store.apk' does not exist or is not accessible 
+Host info: host: 'MacBook-Pro.local', ip: 'fe80:0:0:0:cc9:a671:c4d:2258%en0'
+Build info: version: '4.54.0', revision: 'f37502c'
+System info: os.name: 'Mac OS X', os.arch: 'aarch64', os.version: '26.6.2', java.version: '25.0.4.1'
+Driver info: io.appium.java_client.android.AndroidDriver
+Command: [null, newSession {capabilities=[Capabilities {appium:app: Users/parumohan/eclipse-wor..., appium:automationName: UIAutomator2, appium:deviceName: emulator-5556, appium:systemPort: 8200, platformName: ANDROID}]}]
+Capabilities {appium:app: Users/parumohan/eclipse-wor..., appium:automationName: UIAutomator2, appium:deviceName: emulator-5556, appium:systemPort: 8200, platformName: ANDROID}
+at org.openqa.selenium.remote.ProtocolHandshake.createSession(ProtocolHandshake.java:115)
+at org.openqa.selenium.remote.ProtocolHandshake.createSession(ProtocolHandshake.java:76)
+at org.openqa.selenium.remote.ProtocolHandshake.createSession(ProtocolHandshake.java:62)
+at io.appium.java_client.remote.AppiumCommandExecutor.createSession(AppiumCommandExecutor.java:178)
+at io.appium.java_client.remote.AppiumCommandExecutor.execute(AppiumCommandExecutor.java:243)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:705)
+at io.appium.java_client.AppiumDriver.startSession(AppiumDriver.java:308)
+at org.openqa.selenium.remote.RemoteWebDriver.<init>(RemoteWebDriver.java:261)
+at org.openqa.selenium.remote.RemoteWebDriver.<init>(RemoteWebDriver.java:225)
+at io.appium.java_client.AppiumDriver.<init>(AppiumDriver.java:98)
+at io.appium.java_client.AppiumDriver.<init>(AppiumDriver.java:109)
+at io.appium.java_client.android.AndroidDriver.<init>(AndroidDriver.java:108)
+at testBase.BaseClass.ConfigureAppium(BaseClass.java:29)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
+at org.testng.internal.invokers.TestMethodWorker.invokeBeforeClassMethods(TestMethodWorker.java:188)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:545)
+at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:328)
+at org.testng.internal.thread.graph.TestNGFutureTask.run(TestNGFutureTask.java:22)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+at java.base/java.lang.Thread.run(Thread.java:1474)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.SessionNotCreatedException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ConfigureAppium -->
+        <test-method signature="TermsAndConditionsTest()[pri:0, instance:testCases.TermsAndConditions@795cd85e]" started-at="2026-12-01T12:35:43 MST" name="TermsAndConditionsTest" finished-at="2026-12-01T12:35:43 MST" duration-ms="0" status="SKIP">
+          <exception class="org.openqa.selenium.SessionNotCreatedException">
+            <message>
+              <![CDATA[Could not start a new session. Response code 500. Message: The application at '/Users/parumohan/Users/parumohan/eclipse-workspace/EcommerceMobileHub/src/test/resources/General-Store.apk' does not exist or is not accessible 
+Host info: host: 'MacBook-Pro.local', ip: 'fe80:0:0:0:cc9:a671:c4d:2258%en0'
+Build info: version: '4.54.0', revision: 'f37502c'
+System info: os.name: 'Mac OS X', os.arch: 'aarch64', os.version: '26.6.2', java.version: '25.0.4.1'
+Driver info: io.appium.java_client.android.AndroidDriver
+Command: [null, newSession {capabilities=[Capabilities {appium:app: Users/parumohan/eclipse-wor..., appium:automationName: UIAutomator2, appium:deviceName: emulator-5556, appium:systemPort: 8200, platformName: ANDROID}]}]
+Capabilities {appium:app: Users/parumohan/eclipse-wor..., appium:automationName: UIAutomator2, appium:deviceName: emulator-5556, appium:systemPort: 8200, platformName: ANDROID}]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.SessionNotCreatedException: Could not start a new session. Response code 500. Message: The application at '/Users/parumohan/Users/parumohan/eclipse-workspace/EcommerceMobileHub/src/test/resources/General-Store.apk' does not exist or is not accessible 
+Host info: host: 'MacBook-Pro.local', ip: 'fe80:0:0:0:cc9:a671:c4d:2258%en0'
+Build info: version: '4.54.0', revision: 'f37502c'
+System info: os.name: 'Mac OS X', os.arch: 'aarch64', os.version: '26.6.2', java.version: '25.0.4.1'
+Driver info: io.appium.java_client.android.AndroidDriver
+Command: [null, newSession {capabilities=[Capabilities {appium:app: Users/parumohan/eclipse-wor..., appium:automationName: UIAutomator2, appium:deviceName: emulator-5556, appium:systemPort: 8200, platformName: ANDROID}]}]
+Capabilities {appium:app: Users/parumohan/eclipse-wor..., appium:automationName: UIAutomator2, appium:deviceName: emulator-5556, appium:systemPort: 8200, platformName: ANDROID}
+at org.openqa.selenium.remote.ProtocolHandshake.createSession(ProtocolHandshake.java:115)
+at org.openqa.selenium.remote.ProtocolHandshake.createSession(ProtocolHandshake.java:76)
+at org.openqa.selenium.remote.ProtocolHandshake.createSession(ProtocolHandshake.java:62)
+at io.appium.java_client.remote.AppiumCommandExecutor.createSession(AppiumCommandExecutor.java:178)
+at io.appium.java_client.remote.AppiumCommandExecutor.execute(AppiumCommandExecutor.java:243)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:705)
+at io.appium.java_client.AppiumDriver.startSession(AppiumDriver.java:308)
+at org.openqa.selenium.remote.RemoteWebDriver.<init>(RemoteWebDriver.java:261)
+at org.openqa.selenium.remote.RemoteWebDriver.<init>(RemoteWebDriver.java:225)
+at io.appium.java_client.AppiumDriver.<init>(AppiumDriver.java:98)
+at io.appium.java_client.AppiumDriver.<init>(AppiumDriver.java:109)
+at io.appium.java_client.android.AndroidDriver.<init>(AndroidDriver.java:108)
+at testBase.BaseClass.ConfigureAppium(BaseClass.java:29)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
+at org.testng.internal.invokers.TestMethodWorker.invokeBeforeClassMethods(TestMethodWorker.java:188)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:545)
+at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:328)
+at org.testng.internal.thread.graph.TestNGFutureTask.run(TestNGFutureTask.java:22)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+at java.base/java.lang.Thread.run(Thread.java:1474)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.SessionNotCreatedException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TermsAndConditionsTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.TermsAndConditions@795cd85e]" started-at="2026-12-01T12:35:43 MST" name="tearDown" finished-at="2026-12-01T12:35:43 MST" duration-ms="0" status="SKIP">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testCases.TermsAndConditions -->
+      <class name="testCases.LaunchApp">
+        <test-method is-config="true" signature="ConfigureAppium(java.lang.String,java.lang.String)[pri:0, instance:testCases.LaunchApp@43195e57]" started-at="2026-12-01T12:35:42 MST" name="ConfigureAppium" finished-at="2026-12-01T12:35:43 MST" duration-ms="434" status="FAIL">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[emulator-5556]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[8200]]>
+              </value>
+            </param>
+          </params>
+          <exception class="org.openqa.selenium.SessionNotCreatedException">
+            <message>
+              <![CDATA[Could not start a new session. Response code 500. Message: The application at '/Users/parumohan/Users/parumohan/eclipse-workspace/EcommerceMobileHub/src/test/resources/General-Store.apk' does not exist or is not accessible 
+Host info: host: 'MacBook-Pro.local', ip: 'fe80:0:0:0:cc9:a671:c4d:2258%en0'
+Build info: version: '4.54.0', revision: 'f37502c'
+System info: os.name: 'Mac OS X', os.arch: 'aarch64', os.version: '26.6.2', java.version: '25.0.4.1'
+Driver info: io.appium.java_client.android.AndroidDriver
+Command: [null, newSession {capabilities=[Capabilities {appium:app: Users/parumohan/eclipse-wor..., appium:automationName: UIAutomator2, appium:deviceName: emulator-5556, appium:systemPort: 8200, platformName: ANDROID}]}]
+Capabilities {appium:app: Users/parumohan/eclipse-wor..., appium:automationName: UIAutomator2, appium:deviceName: emulator-5556, appium:systemPort: 8200, platformName: ANDROID}]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.SessionNotCreatedException: Could not start a new session. Response code 500. Message: The application at '/Users/parumohan/Users/parumohan/eclipse-workspace/EcommerceMobileHub/src/test/resources/General-Store.apk' does not exist or is not accessible 
+Host info: host: 'MacBook-Pro.local', ip: 'fe80:0:0:0:cc9:a671:c4d:2258%en0'
+Build info: version: '4.54.0', revision: 'f37502c'
+System info: os.name: 'Mac OS X', os.arch: 'aarch64', os.version: '26.6.2', java.version: '25.0.4.1'
+Driver info: io.appium.java_client.android.AndroidDriver
+Command: [null, newSession {capabilities=[Capabilities {appium:app: Users/parumohan/eclipse-wor..., appium:automationName: UIAutomator2, appium:deviceName: emulator-5556, appium:systemPort: 8200, platformName: ANDROID}]}]
+Capabilities {appium:app: Users/parumohan/eclipse-wor..., appium:automationName: UIAutomator2, appium:deviceName: emulator-5556, appium:systemPort: 8200, platformName: ANDROID}
+at org.openqa.selenium.remote.ProtocolHandshake.createSession(ProtocolHandshake.java:115)
+at org.openqa.selenium.remote.ProtocolHandshake.createSession(ProtocolHandshake.java:76)
+at org.openqa.selenium.remote.ProtocolHandshake.createSession(ProtocolHandshake.java:62)
+at io.appium.java_client.remote.AppiumCommandExecutor.createSession(AppiumCommandExecutor.java:178)
+at io.appium.java_client.remote.AppiumCommandExecutor.execute(AppiumCommandExecutor.java:243)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:705)
+at io.appium.java_client.AppiumDriver.startSession(AppiumDriver.java:308)
+at org.openqa.selenium.remote.RemoteWebDriver.<init>(RemoteWebDriver.java:261)
+at org.openqa.selenium.remote.RemoteWebDriver.<init>(RemoteWebDriver.java:225)
+at io.appium.java_client.AppiumDriver.<init>(AppiumDriver.java:98)
+at io.appium.java_client.AppiumDriver.<init>(AppiumDriver.java:109)
+at io.appium.java_client.android.AndroidDriver.<init>(AndroidDriver.java:108)
+at testBase.BaseClass.ConfigureAppium(BaseClass.java:29)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
+at org.testng.internal.invokers.TestMethodWorker.invokeBeforeClassMethods(TestMethodWorker.java:188)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:545)
+at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:328)
+at org.testng.internal.thread.graph.TestNGFutureTask.run(TestNGFutureTask.java:22)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+at java.base/java.lang.Thread.run(Thread.java:1474)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.SessionNotCreatedException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ConfigureAppium -->
+        <test-method signature="LaunchAppTest()[pri:0, instance:testCases.LaunchApp@43195e57]" started-at="2026-12-01T12:35:43 MST" name="LaunchAppTest" finished-at="2026-12-01T12:35:43 MST" duration-ms="0" status="SKIP">
+          <exception class="org.openqa.selenium.SessionNotCreatedException">
+            <message>
+              <![CDATA[Could not start a new session. Response code 500. Message: The application at '/Users/parumohan/Users/parumohan/eclipse-workspace/EcommerceMobileHub/src/test/resources/General-Store.apk' does not exist or is not accessible 
+Host info: host: 'MacBook-Pro.local', ip: 'fe80:0:0:0:cc9:a671:c4d:2258%en0'
+Build info: version: '4.54.0', revision: 'f37502c'
+System info: os.name: 'Mac OS X', os.arch: 'aarch64', os.version: '26.6.2', java.version: '25.0.4.1'
+Driver info: io.appium.java_client.android.AndroidDriver
+Command: [null, newSession {capabilities=[Capabilities {appium:app: Users/parumohan/eclipse-wor..., appium:automationName: UIAutomator2, appium:deviceName: emulator-5556, appium:systemPort: 8200, platformName: ANDROID}]}]
+Capabilities {appium:app: Users/parumohan/eclipse-wor..., appium:automationName: UIAutomator2, appium:deviceName: emulator-5556, appium:systemPort: 8200, platformName: ANDROID}]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.SessionNotCreatedException: Could not start a new session. Response code 500. Message: The application at '/Users/parumohan/Users/parumohan/eclipse-workspace/EcommerceMobileHub/src/test/resources/General-Store.apk' does not exist or is not accessible 
+Host info: host: 'MacBook-Pro.local', ip: 'fe80:0:0:0:cc9:a671:c4d:2258%en0'
+Build info: version: '4.54.0', revision: 'f37502c'
+System info: os.name: 'Mac OS X', os.arch: 'aarch64', os.version: '26.6.2', java.version: '25.0.4.1'
+Driver info: io.appium.java_client.android.AndroidDriver
+Command: [null, newSession {capabilities=[Capabilities {appium:app: Users/parumohan/eclipse-wor..., appium:automationName: UIAutomator2, appium:deviceName: emulator-5556, appium:systemPort: 8200, platformName: ANDROID}]}]
+Capabilities {appium:app: Users/parumohan/eclipse-wor..., appium:automationName: UIAutomator2, appium:deviceName: emulator-5556, appium:systemPort: 8200, platformName: ANDROID}
+at org.openqa.selenium.remote.ProtocolHandshake.createSession(ProtocolHandshake.java:115)
+at org.openqa.selenium.remote.ProtocolHandshake.createSession(ProtocolHandshake.java:76)
+at org.openqa.selenium.remote.ProtocolHandshake.createSession(ProtocolHandshake.java:62)
+at io.appium.java_client.remote.AppiumCommandExecutor.createSession(AppiumCommandExecutor.java:178)
+at io.appium.java_client.remote.AppiumCommandExecutor.execute(AppiumCommandExecutor.java:243)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:705)
+at io.appium.java_client.AppiumDriver.startSession(AppiumDriver.java:308)
+at org.openqa.selenium.remote.RemoteWebDriver.<init>(RemoteWebDriver.java:261)
+at org.openqa.selenium.remote.RemoteWebDriver.<init>(RemoteWebDriver.java:225)
+at io.appium.java_client.AppiumDriver.<init>(AppiumDriver.java:98)
+at io.appium.java_client.AppiumDriver.<init>(AppiumDriver.java:109)
+at io.appium.java_client.android.AndroidDriver.<init>(AndroidDriver.java:108)
+at testBase.BaseClass.ConfigureAppium(BaseClass.java:29)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
+at org.testng.internal.invokers.TestMethodWorker.invokeBeforeClassMethods(TestMethodWorker.java:188)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:545)
+at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:328)
+at org.testng.internal.thread.graph.TestNGFutureTask.run(TestNGFutureTask.java:22)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+at java.base/java.lang.Thread.run(Thread.java:1474)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.SessionNotCreatedException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- LaunchAppTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.LaunchApp@43195e57]" started-at="2026-12-01T12:35:43 MST" name="tearDown" finished-at="2026-12-01T12:35:43 MST" duration-ms="0" status="SKIP">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testCases.LaunchApp -->
+      <class name="testCases.AddToCart">
+        <test-method is-config="true" signature="ConfigureAppium(java.lang.String,java.lang.String)[pri:0, instance:testCases.AddToCart@402bba4f]" started-at="2026-12-01T12:35:43 MST" name="ConfigureAppium" finished-at="2026-12-01T12:35:43 MST" duration-ms="171" status="FAIL">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[emulator-5556]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[8200]]>
+              </value>
+            </param>
+          </params>
+          <exception class="org.openqa.selenium.SessionNotCreatedException">
+            <message>
+              <![CDATA[Could not start a new session. Response code 500. Message: The application at '/Users/parumohan/Users/parumohan/eclipse-workspace/EcommerceMobileHub/src/test/resources/General-Store.apk' does not exist or is not accessible 
+Host info: host: 'MacBook-Pro.local', ip: 'fe80:0:0:0:cc9:a671:c4d:2258%en0'
+Build info: version: '4.54.0', revision: 'f37502c'
+System info: os.name: 'Mac OS X', os.arch: 'aarch64', os.version: '26.6.2', java.version: '25.0.4.1'
+Driver info: io.appium.java_client.android.AndroidDriver
+Command: [null, newSession {capabilities=[Capabilities {appium:app: Users/parumohan/eclipse-wor..., appium:automationName: UIAutomator2, appium:deviceName: emulator-5556, appium:systemPort: 8200, platformName: ANDROID}]}]
+Capabilities {appium:app: Users/parumohan/eclipse-wor..., appium:automationName: UIAutomator2, appium:deviceName: emulator-5556, appium:systemPort: 8200, platformName: ANDROID}]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.SessionNotCreatedException: Could not start a new session. Response code 500. Message: The application at '/Users/parumohan/Users/parumohan/eclipse-workspace/EcommerceMobileHub/src/test/resources/General-Store.apk' does not exist or is not accessible 
+Host info: host: 'MacBook-Pro.local', ip: 'fe80:0:0:0:cc9:a671:c4d:2258%en0'
+Build info: version: '4.54.0', revision: 'f37502c'
+System info: os.name: 'Mac OS X', os.arch: 'aarch64', os.version: '26.6.2', java.version: '25.0.4.1'
+Driver info: io.appium.java_client.android.AndroidDriver
+Command: [null, newSession {capabilities=[Capabilities {appium:app: Users/parumohan/eclipse-wor..., appium:automationName: UIAutomator2, appium:deviceName: emulator-5556, appium:systemPort: 8200, platformName: ANDROID}]}]
+Capabilities {appium:app: Users/parumohan/eclipse-wor..., appium:automationName: UIAutomator2, appium:deviceName: emulator-5556, appium:systemPort: 8200, platformName: ANDROID}
+at org.openqa.selenium.remote.ProtocolHandshake.createSession(ProtocolHandshake.java:115)
+at org.openqa.selenium.remote.ProtocolHandshake.createSession(ProtocolHandshake.java:76)
+at org.openqa.selenium.remote.ProtocolHandshake.createSession(ProtocolHandshake.java:62)
+at io.appium.java_client.remote.AppiumCommandExecutor.createSession(AppiumCommandExecutor.java:178)
+at io.appium.java_client.remote.AppiumCommandExecutor.execute(AppiumCommandExecutor.java:243)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:705)
+at io.appium.java_client.AppiumDriver.startSession(AppiumDriver.java:308)
+at org.openqa.selenium.remote.RemoteWebDriver.<init>(RemoteWebDriver.java:261)
+at org.openqa.selenium.remote.RemoteWebDriver.<init>(RemoteWebDriver.java:225)
+at io.appium.java_client.AppiumDriver.<init>(AppiumDriver.java:98)
+at io.appium.java_client.AppiumDriver.<init>(AppiumDriver.java:109)
+at io.appium.java_client.android.AndroidDriver.<init>(AndroidDriver.java:108)
+at testBase.BaseClass.ConfigureAppium(BaseClass.java:29)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
+at org.testng.internal.invokers.TestMethodWorker.invokeBeforeClassMethods(TestMethodWorker.java:188)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:545)
+at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:328)
+at org.testng.internal.thread.graph.TestNGFutureTask.run(TestNGFutureTask.java:22)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+at java.base/java.lang.Thread.run(Thread.java:1474)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.SessionNotCreatedException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ConfigureAppium -->
+        <test-method signature="AddToCartTest()[pri:0, instance:testCases.AddToCart@402bba4f]" started-at="2026-12-01T12:35:43 MST" name="AddToCartTest" finished-at="2026-12-01T12:35:43 MST" duration-ms="0" status="SKIP">
+          <exception class="org.openqa.selenium.SessionNotCreatedException">
+            <message>
+              <![CDATA[Could not start a new session. Response code 500. Message: The application at '/Users/parumohan/Users/parumohan/eclipse-workspace/EcommerceMobileHub/src/test/resources/General-Store.apk' does not exist or is not accessible 
+Host info: host: 'MacBook-Pro.local', ip: 'fe80:0:0:0:cc9:a671:c4d:2258%en0'
+Build info: version: '4.54.0', revision: 'f37502c'
+System info: os.name: 'Mac OS X', os.arch: 'aarch64', os.version: '26.6.2', java.version: '25.0.4.1'
+Driver info: io.appium.java_client.android.AndroidDriver
+Command: [null, newSession {capabilities=[Capabilities {appium:app: Users/parumohan/eclipse-wor..., appium:automationName: UIAutomator2, appium:deviceName: emulator-5556, appium:systemPort: 8200, platformName: ANDROID}]}]
+Capabilities {appium:app: Users/parumohan/eclipse-wor..., appium:automationName: UIAutomator2, appium:deviceName: emulator-5556, appium:systemPort: 8200, platformName: ANDROID}]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.SessionNotCreatedException: Could not start a new session. Response code 500. Message: The application at '/Users/parumohan/Users/parumohan/eclipse-workspace/EcommerceMobileHub/src/test/resources/General-Store.apk' does not exist or is not accessible 
+Host info: host: 'MacBook-Pro.local', ip: 'fe80:0:0:0:cc9:a671:c4d:2258%en0'
+Build info: version: '4.54.0', revision: 'f37502c'
+System info: os.name: 'Mac OS X', os.arch: 'aarch64', os.version: '26.6.2', java.version: '25.0.4.1'
+Driver info: io.appium.java_client.android.AndroidDriver
+Command: [null, newSession {capabilities=[Capabilities {appium:app: Users/parumohan/eclipse-wor..., appium:automationName: UIAutomator2, appium:deviceName: emulator-5556, appium:systemPort: 8200, platformName: ANDROID}]}]
+Capabilities {appium:app: Users/parumohan/eclipse-wor..., appium:automationName: UIAutomator2, appium:deviceName: emulator-5556, appium:systemPort: 8200, platformName: ANDROID}
+at org.openqa.selenium.remote.ProtocolHandshake.createSession(ProtocolHandshake.java:115)
+at org.openqa.selenium.remote.ProtocolHandshake.createSession(ProtocolHandshake.java:76)
+at org.openqa.selenium.remote.ProtocolHandshake.createSession(ProtocolHandshake.java:62)
+at io.appium.java_client.remote.AppiumCommandExecutor.createSession(AppiumCommandExecutor.java:178)
+at io.appium.java_client.remote.AppiumCommandExecutor.execute(AppiumCommandExecutor.java:243)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:705)
+at io.appium.java_client.AppiumDriver.startSession(AppiumDriver.java:308)
+at org.openqa.selenium.remote.RemoteWebDriver.<init>(RemoteWebDriver.java:261)
+at org.openqa.selenium.remote.RemoteWebDriver.<init>(RemoteWebDriver.java:225)
+at io.appium.java_client.AppiumDriver.<init>(AppiumDriver.java:98)
+at io.appium.java_client.AppiumDriver.<init>(AppiumDriver.java:109)
+at io.appium.java_client.android.AndroidDriver.<init>(AndroidDriver.java:108)
+at testBase.BaseClass.ConfigureAppium(BaseClass.java:29)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
+at org.testng.internal.invokers.TestMethodWorker.invokeBeforeClassMethods(TestMethodWorker.java:188)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:545)
+at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:328)
+at org.testng.internal.thread.graph.TestNGFutureTask.run(TestNGFutureTask.java:22)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+at java.base/java.lang.Thread.run(Thread.java:1474)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.SessionNotCreatedException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- AddToCartTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.AddToCart@402bba4f]" started-at="2026-12-01T12:35:43 MST" name="tearDown" finished-at="2026-12-01T12:35:43 MST" duration-ms="0" status="SKIP">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testCases.AddToCart -->
+      <class name="testCases.ValidateToastMessage">
+        <test-method is-config="true" signature="ConfigureAppium(java.lang.String,java.lang.String)[pri:0, instance:testCases.ValidateToastMessage@f5ac9e4]" started-at="2026-12-01T12:35:43 MST" name="ConfigureAppium" finished-at="2026-12-01T12:35:43 MST" duration-ms="161" status="FAIL">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[emulator-5556]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[8200]]>
+              </value>
+            </param>
+          </params>
+          <exception class="org.openqa.selenium.SessionNotCreatedException">
+            <message>
+              <![CDATA[Could not start a new session. Response code 500. Message: The application at '/Users/parumohan/Users/parumohan/eclipse-workspace/EcommerceMobileHub/src/test/resources/General-Store.apk' does not exist or is not accessible 
+Host info: host: 'MacBook-Pro.local', ip: 'fe80:0:0:0:cc9:a671:c4d:2258%en0'
+Build info: version: '4.54.0', revision: 'f37502c'
+System info: os.name: 'Mac OS X', os.arch: 'aarch64', os.version: '26.6.2', java.version: '25.0.4.1'
+Driver info: io.appium.java_client.android.AndroidDriver
+Command: [null, newSession {capabilities=[Capabilities {appium:app: Users/parumohan/eclipse-wor..., appium:automationName: UIAutomator2, appium:deviceName: emulator-5556, appium:systemPort: 8200, platformName: ANDROID}]}]
+Capabilities {appium:app: Users/parumohan/eclipse-wor..., appium:automationName: UIAutomator2, appium:deviceName: emulator-5556, appium:systemPort: 8200, platformName: ANDROID}]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.SessionNotCreatedException: Could not start a new session. Response code 500. Message: The application at '/Users/parumohan/Users/parumohan/eclipse-workspace/EcommerceMobileHub/src/test/resources/General-Store.apk' does not exist or is not accessible 
+Host info: host: 'MacBook-Pro.local', ip: 'fe80:0:0:0:cc9:a671:c4d:2258%en0'
+Build info: version: '4.54.0', revision: 'f37502c'
+System info: os.name: 'Mac OS X', os.arch: 'aarch64', os.version: '26.6.2', java.version: '25.0.4.1'
+Driver info: io.appium.java_client.android.AndroidDriver
+Command: [null, newSession {capabilities=[Capabilities {appium:app: Users/parumohan/eclipse-wor..., appium:automationName: UIAutomator2, appium:deviceName: emulator-5556, appium:systemPort: 8200, platformName: ANDROID}]}]
+Capabilities {appium:app: Users/parumohan/eclipse-wor..., appium:automationName: UIAutomator2, appium:deviceName: emulator-5556, appium:systemPort: 8200, platformName: ANDROID}
+at org.openqa.selenium.remote.ProtocolHandshake.createSession(ProtocolHandshake.java:115)
+at org.openqa.selenium.remote.ProtocolHandshake.createSession(ProtocolHandshake.java:76)
+at org.openqa.selenium.remote.ProtocolHandshake.createSession(ProtocolHandshake.java:62)
+at io.appium.java_client.remote.AppiumCommandExecutor.createSession(AppiumCommandExecutor.java:178)
+at io.appium.java_client.remote.AppiumCommandExecutor.execute(AppiumCommandExecutor.java:243)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:705)
+at io.appium.java_client.AppiumDriver.startSession(AppiumDriver.java:308)
+at org.openqa.selenium.remote.RemoteWebDriver.<init>(RemoteWebDriver.java:261)
+at org.openqa.selenium.remote.RemoteWebDriver.<init>(RemoteWebDriver.java:225)
+at io.appium.java_client.AppiumDriver.<init>(AppiumDriver.java:98)
+at io.appium.java_client.AppiumDriver.<init>(AppiumDriver.java:109)
+at io.appium.java_client.android.AndroidDriver.<init>(AndroidDriver.java:108)
+at testBase.BaseClass.ConfigureAppium(BaseClass.java:29)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
+at org.testng.internal.invokers.TestMethodWorker.invokeBeforeClassMethods(TestMethodWorker.java:188)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:545)
+at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:328)
+at org.testng.internal.thread.graph.TestNGFutureTask.run(TestNGFutureTask.java:22)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+at java.base/java.lang.Thread.run(Thread.java:1474)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.SessionNotCreatedException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ConfigureAppium -->
+        <test-method signature="ValidateToastMessageTest()[pri:0, instance:testCases.ValidateToastMessage@f5ac9e4]" started-at="2026-12-01T12:35:43 MST" name="ValidateToastMessageTest" finished-at="2026-12-01T12:35:43 MST" duration-ms="0" status="SKIP">
+          <exception class="org.openqa.selenium.SessionNotCreatedException">
+            <message>
+              <![CDATA[Could not start a new session. Response code 500. Message: The application at '/Users/parumohan/Users/parumohan/eclipse-workspace/EcommerceMobileHub/src/test/resources/General-Store.apk' does not exist or is not accessible 
+Host info: host: 'MacBook-Pro.local', ip: 'fe80:0:0:0:cc9:a671:c4d:2258%en0'
+Build info: version: '4.54.0', revision: 'f37502c'
+System info: os.name: 'Mac OS X', os.arch: 'aarch64', os.version: '26.6.2', java.version: '25.0.4.1'
+Driver info: io.appium.java_client.android.AndroidDriver
+Command: [null, newSession {capabilities=[Capabilities {appium:app: Users/parumohan/eclipse-wor..., appium:automationName: UIAutomator2, appium:deviceName: emulator-5556, appium:systemPort: 8200, platformName: ANDROID}]}]
+Capabilities {appium:app: Users/parumohan/eclipse-wor..., appium:automationName: UIAutomator2, appium:deviceName: emulator-5556, appium:systemPort: 8200, platformName: ANDROID}]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.SessionNotCreatedException: Could not start a new session. Response code 500. Message: The application at '/Users/parumohan/Users/parumohan/eclipse-workspace/EcommerceMobileHub/src/test/resources/General-Store.apk' does not exist or is not accessible 
+Host info: host: 'MacBook-Pro.local', ip: 'fe80:0:0:0:cc9:a671:c4d:2258%en0'
+Build info: version: '4.54.0', revision: 'f37502c'
+System info: os.name: 'Mac OS X', os.arch: 'aarch64', os.version: '26.6.2', java.version: '25.0.4.1'
+Driver info: io.appium.java_client.android.AndroidDriver
+Command: [null, newSession {capabilities=[Capabilities {appium:app: Users/parumohan/eclipse-wor..., appium:automationName: UIAutomator2, appium:deviceName: emulator-5556, appium:systemPort: 8200, platformName: ANDROID}]}]
+Capabilities {appium:app: Users/parumohan/eclipse-wor..., appium:automationName: UIAutomator2, appium:deviceName: emulator-5556, appium:systemPort: 8200, platformName: ANDROID}
+at org.openqa.selenium.remote.ProtocolHandshake.createSession(ProtocolHandshake.java:115)
+at org.openqa.selenium.remote.ProtocolHandshake.createSession(ProtocolHandshake.java:76)
+at org.openqa.selenium.remote.ProtocolHandshake.createSession(ProtocolHandshake.java:62)
+at io.appium.java_client.remote.AppiumCommandExecutor.createSession(AppiumCommandExecutor.java:178)
+at io.appium.java_client.remote.AppiumCommandExecutor.execute(AppiumCommandExecutor.java:243)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:705)
+at io.appium.java_client.AppiumDriver.startSession(AppiumDriver.java:308)
+at org.openqa.selenium.remote.RemoteWebDriver.<init>(RemoteWebDriver.java:261)
+at org.openqa.selenium.remote.RemoteWebDriver.<init>(RemoteWebDriver.java:225)
+at io.appium.java_client.AppiumDriver.<init>(AppiumDriver.java:98)
+at io.appium.java_client.AppiumDriver.<init>(AppiumDriver.java:109)
+at io.appium.java_client.android.AndroidDriver.<init>(AndroidDriver.java:108)
+at testBase.BaseClass.ConfigureAppium(BaseClass.java:29)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
+at org.testng.internal.invokers.TestMethodWorker.invokeBeforeClassMethods(TestMethodWorker.java:188)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:545)
+at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:328)
+at org.testng.internal.thread.graph.TestNGFutureTask.run(TestNGFutureTask.java:22)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+at java.base/java.lang.Thread.run(Thread.java:1474)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.SessionNotCreatedException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ValidateToastMessageTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.ValidateToastMessage@f5ac9e4]" started-at="2026-12-01T12:35:43 MST" name="tearDown" finished-at="2026-12-01T12:35:43 MST" duration-ms="0" status="SKIP">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testCases.ValidateToastMessage -->
+      <class name="testCases.LetsShop">
+        <test-method is-config="true" signature="ConfigureAppium(java.lang.String,java.lang.String)[pri:0, instance:testCases.LetsShop@6e171cd7]" started-at="2026-12-01T12:35:42 MST" name="ConfigureAppium" finished-at="2026-12-01T12:35:43 MST" duration-ms="434" status="FAIL">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[emulator-5556]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[8200]]>
+              </value>
+            </param>
+          </params>
+          <exception class="org.openqa.selenium.SessionNotCreatedException">
+            <message>
+              <![CDATA[Could not start a new session. Response code 500. Message: The application at '/Users/parumohan/Users/parumohan/eclipse-workspace/EcommerceMobileHub/src/test/resources/General-Store.apk' does not exist or is not accessible 
+Host info: host: 'MacBook-Pro.local', ip: 'fe80:0:0:0:cc9:a671:c4d:2258%en0'
+Build info: version: '4.54.0', revision: 'f37502c'
+System info: os.name: 'Mac OS X', os.arch: 'aarch64', os.version: '26.6.2', java.version: '25.0.4.1'
+Driver info: io.appium.java_client.android.AndroidDriver
+Command: [null, newSession {capabilities=[Capabilities {appium:app: Users/parumohan/eclipse-wor..., appium:automationName: UIAutomator2, appium:deviceName: emulator-5556, appium:systemPort: 8200, platformName: ANDROID}]}]
+Capabilities {appium:app: Users/parumohan/eclipse-wor..., appium:automationName: UIAutomator2, appium:deviceName: emulator-5556, appium:systemPort: 8200, platformName: ANDROID}]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.SessionNotCreatedException: Could not start a new session. Response code 500. Message: The application at '/Users/parumohan/Users/parumohan/eclipse-workspace/EcommerceMobileHub/src/test/resources/General-Store.apk' does not exist or is not accessible 
+Host info: host: 'MacBook-Pro.local', ip: 'fe80:0:0:0:cc9:a671:c4d:2258%en0'
+Build info: version: '4.54.0', revision: 'f37502c'
+System info: os.name: 'Mac OS X', os.arch: 'aarch64', os.version: '26.6.2', java.version: '25.0.4.1'
+Driver info: io.appium.java_client.android.AndroidDriver
+Command: [null, newSession {capabilities=[Capabilities {appium:app: Users/parumohan/eclipse-wor..., appium:automationName: UIAutomator2, appium:deviceName: emulator-5556, appium:systemPort: 8200, platformName: ANDROID}]}]
+Capabilities {appium:app: Users/parumohan/eclipse-wor..., appium:automationName: UIAutomator2, appium:deviceName: emulator-5556, appium:systemPort: 8200, platformName: ANDROID}
+at org.openqa.selenium.remote.ProtocolHandshake.createSession(ProtocolHandshake.java:115)
+at org.openqa.selenium.remote.ProtocolHandshake.createSession(ProtocolHandshake.java:76)
+at org.openqa.selenium.remote.ProtocolHandshake.createSession(ProtocolHandshake.java:62)
+at io.appium.java_client.remote.AppiumCommandExecutor.createSession(AppiumCommandExecutor.java:178)
+at io.appium.java_client.remote.AppiumCommandExecutor.execute(AppiumCommandExecutor.java:243)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:705)
+at io.appium.java_client.AppiumDriver.startSession(AppiumDriver.java:308)
+at org.openqa.selenium.remote.RemoteWebDriver.<init>(RemoteWebDriver.java:261)
+at org.openqa.selenium.remote.RemoteWebDriver.<init>(RemoteWebDriver.java:225)
+at io.appium.java_client.AppiumDriver.<init>(AppiumDriver.java:98)
+at io.appium.java_client.AppiumDriver.<init>(AppiumDriver.java:109)
+at io.appium.java_client.android.AndroidDriver.<init>(AndroidDriver.java:108)
+at testBase.BaseClass.ConfigureAppium(BaseClass.java:29)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
+at org.testng.internal.invokers.TestMethodWorker.invokeBeforeClassMethods(TestMethodWorker.java:188)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:545)
+at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:328)
+at org.testng.internal.thread.graph.TestNGFutureTask.run(TestNGFutureTask.java:22)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+at java.base/java.lang.Thread.run(Thread.java:1474)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.SessionNotCreatedException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ConfigureAppium -->
+        <test-method signature="LetsShopTest()[pri:0, instance:testCases.LetsShop@6e171cd7]" started-at="2026-12-01T12:35:43 MST" name="LetsShopTest" finished-at="2026-12-01T12:35:43 MST" duration-ms="0" status="SKIP">
+          <exception class="org.openqa.selenium.SessionNotCreatedException">
+            <message>
+              <![CDATA[Could not start a new session. Response code 500. Message: The application at '/Users/parumohan/Users/parumohan/eclipse-workspace/EcommerceMobileHub/src/test/resources/General-Store.apk' does not exist or is not accessible 
+Host info: host: 'MacBook-Pro.local', ip: 'fe80:0:0:0:cc9:a671:c4d:2258%en0'
+Build info: version: '4.54.0', revision: 'f37502c'
+System info: os.name: 'Mac OS X', os.arch: 'aarch64', os.version: '26.6.2', java.version: '25.0.4.1'
+Driver info: io.appium.java_client.android.AndroidDriver
+Command: [null, newSession {capabilities=[Capabilities {appium:app: Users/parumohan/eclipse-wor..., appium:automationName: UIAutomator2, appium:deviceName: emulator-5556, appium:systemPort: 8200, platformName: ANDROID}]}]
+Capabilities {appium:app: Users/parumohan/eclipse-wor..., appium:automationName: UIAutomator2, appium:deviceName: emulator-5556, appium:systemPort: 8200, platformName: ANDROID}]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.SessionNotCreatedException: Could not start a new session. Response code 500. Message: The application at '/Users/parumohan/Users/parumohan/eclipse-workspace/EcommerceMobileHub/src/test/resources/General-Store.apk' does not exist or is not accessible 
+Host info: host: 'MacBook-Pro.local', ip: 'fe80:0:0:0:cc9:a671:c4d:2258%en0'
+Build info: version: '4.54.0', revision: 'f37502c'
+System info: os.name: 'Mac OS X', os.arch: 'aarch64', os.version: '26.6.2', java.version: '25.0.4.1'
+Driver info: io.appium.java_client.android.AndroidDriver
+Command: [null, newSession {capabilities=[Capabilities {appium:app: Users/parumohan/eclipse-wor..., appium:automationName: UIAutomator2, appium:deviceName: emulator-5556, appium:systemPort: 8200, platformName: ANDROID}]}]
+Capabilities {appium:app: Users/parumohan/eclipse-wor..., appium:automationName: UIAutomator2, appium:deviceName: emulator-5556, appium:systemPort: 8200, platformName: ANDROID}
+at org.openqa.selenium.remote.ProtocolHandshake.createSession(ProtocolHandshake.java:115)
+at org.openqa.selenium.remote.ProtocolHandshake.createSession(ProtocolHandshake.java:76)
+at org.openqa.selenium.remote.ProtocolHandshake.createSession(ProtocolHandshake.java:62)
+at io.appium.java_client.remote.AppiumCommandExecutor.createSession(AppiumCommandExecutor.java:178)
+at io.appium.java_client.remote.AppiumCommandExecutor.execute(AppiumCommandExecutor.java:243)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:705)
+at io.appium.java_client.AppiumDriver.startSession(AppiumDriver.java:308)
+at org.openqa.selenium.remote.RemoteWebDriver.<init>(RemoteWebDriver.java:261)
+at org.openqa.selenium.remote.RemoteWebDriver.<init>(RemoteWebDriver.java:225)
+at io.appium.java_client.AppiumDriver.<init>(AppiumDriver.java:98)
+at io.appium.java_client.AppiumDriver.<init>(AppiumDriver.java:109)
+at io.appium.java_client.android.AndroidDriver.<init>(AndroidDriver.java:108)
+at testBase.BaseClass.ConfigureAppium(BaseClass.java:29)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
+at org.testng.internal.invokers.TestMethodWorker.invokeBeforeClassMethods(TestMethodWorker.java:188)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:545)
+at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:328)
+at org.testng.internal.thread.graph.TestNGFutureTask.run(TestNGFutureTask.java:22)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+at java.base/java.lang.Thread.run(Thread.java:1474)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.SessionNotCreatedException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- LetsShopTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.LetsShop@6e171cd7]" started-at="2026-12-01T12:35:43 MST" name="tearDown" finished-at="2026-12-01T12:35:43 MST" duration-ms="0" status="SKIP">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testCases.LetsShop -->
+    </test> <!-- AndroidDevice1Test -->
+    <test started-at="2026-12-01T12:35:43 MST" name="AndroidDevice2Test" finished-at="2026-12-01T12:35:43 MST" duration-ms="504">
+      <class name="testCases.ShopSelectingUnitedStates">
+        <test-method is-config="true" signature="ConfigureAppium(java.lang.String,java.lang.String)[pri:0, instance:testCases.ShopSelectingUnitedStates@35cabb2a]" started-at="2026-12-01T12:35:43 MST" name="ConfigureAppium" finished-at="2026-12-01T12:35:43 MST" duration-ms="156" status="FAIL">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[emulator-5554]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[8201]]>
+              </value>
+            </param>
+          </params>
+          <exception class="org.openqa.selenium.SessionNotCreatedException">
+            <message>
+              <![CDATA[Could not start a new session. Response code 500. Message: The application at '/Users/parumohan/Users/parumohan/eclipse-workspace/EcommerceMobileHub/src/test/resources/General-Store.apk' does not exist or is not accessible 
+Host info: host: 'MacBook-Pro.local', ip: 'fe80:0:0:0:cc9:a671:c4d:2258%en0'
+Build info: version: '4.54.0', revision: 'f37502c'
+System info: os.name: 'Mac OS X', os.arch: 'aarch64', os.version: '26.6.2', java.version: '25.0.4.1'
+Driver info: io.appium.java_client.android.AndroidDriver
+Command: [null, newSession {capabilities=[Capabilities {appium:app: Users/parumohan/eclipse-wor..., appium:automationName: UIAutomator2, appium:deviceName: emulator-5554, appium:systemPort: 8201, platformName: ANDROID}]}]
+Capabilities {appium:app: Users/parumohan/eclipse-wor..., appium:automationName: UIAutomator2, appium:deviceName: emulator-5554, appium:systemPort: 8201, platformName: ANDROID}]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.SessionNotCreatedException: Could not start a new session. Response code 500. Message: The application at '/Users/parumohan/Users/parumohan/eclipse-workspace/EcommerceMobileHub/src/test/resources/General-Store.apk' does not exist or is not accessible 
+Host info: host: 'MacBook-Pro.local', ip: 'fe80:0:0:0:cc9:a671:c4d:2258%en0'
+Build info: version: '4.54.0', revision: 'f37502c'
+System info: os.name: 'Mac OS X', os.arch: 'aarch64', os.version: '26.6.2', java.version: '25.0.4.1'
+Driver info: io.appium.java_client.android.AndroidDriver
+Command: [null, newSession {capabilities=[Capabilities {appium:app: Users/parumohan/eclipse-wor..., appium:automationName: UIAutomator2, appium:deviceName: emulator-5554, appium:systemPort: 8201, platformName: ANDROID}]}]
+Capabilities {appium:app: Users/parumohan/eclipse-wor..., appium:automationName: UIAutomator2, appium:deviceName: emulator-5554, appium:systemPort: 8201, platformName: ANDROID}
+at org.openqa.selenium.remote.ProtocolHandshake.createSession(ProtocolHandshake.java:115)
+at org.openqa.selenium.remote.ProtocolHandshake.createSession(ProtocolHandshake.java:76)
+at org.openqa.selenium.remote.ProtocolHandshake.createSession(ProtocolHandshake.java:62)
+at io.appium.java_client.remote.AppiumCommandExecutor.createSession(AppiumCommandExecutor.java:178)
+at io.appium.java_client.remote.AppiumCommandExecutor.execute(AppiumCommandExecutor.java:243)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:705)
+at io.appium.java_client.AppiumDriver.startSession(AppiumDriver.java:308)
+at org.openqa.selenium.remote.RemoteWebDriver.<init>(RemoteWebDriver.java:261)
+at org.openqa.selenium.remote.RemoteWebDriver.<init>(RemoteWebDriver.java:225)
+at io.appium.java_client.AppiumDriver.<init>(AppiumDriver.java:98)
+at io.appium.java_client.AppiumDriver.<init>(AppiumDriver.java:109)
+at io.appium.java_client.android.AndroidDriver.<init>(AndroidDriver.java:108)
+at testBase.BaseClass.ConfigureAppium(BaseClass.java:29)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
+at org.testng.internal.invokers.TestMethodWorker.invokeBeforeClassMethods(TestMethodWorker.java:188)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:545)
+at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:328)
+at org.testng.internal.thread.graph.TestNGFutureTask.run(TestNGFutureTask.java:22)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+at java.base/java.lang.Thread.run(Thread.java:1474)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.SessionNotCreatedException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ConfigureAppium -->
+        <test-method signature="ShopSelectingUnitedStatesTest()[pri:0, instance:testCases.ShopSelectingUnitedStates@35cabb2a]" started-at="2026-12-01T12:35:43 MST" name="ShopSelectingUnitedStatesTest" finished-at="2026-12-01T12:35:43 MST" duration-ms="0" status="SKIP">
+          <exception class="org.openqa.selenium.SessionNotCreatedException">
+            <message>
+              <![CDATA[Could not start a new session. Response code 500. Message: The application at '/Users/parumohan/Users/parumohan/eclipse-workspace/EcommerceMobileHub/src/test/resources/General-Store.apk' does not exist or is not accessible 
+Host info: host: 'MacBook-Pro.local', ip: 'fe80:0:0:0:cc9:a671:c4d:2258%en0'
+Build info: version: '4.54.0', revision: 'f37502c'
+System info: os.name: 'Mac OS X', os.arch: 'aarch64', os.version: '26.6.2', java.version: '25.0.4.1'
+Driver info: io.appium.java_client.android.AndroidDriver
+Command: [null, newSession {capabilities=[Capabilities {appium:app: Users/parumohan/eclipse-wor..., appium:automationName: UIAutomator2, appium:deviceName: emulator-5554, appium:systemPort: 8201, platformName: ANDROID}]}]
+Capabilities {appium:app: Users/parumohan/eclipse-wor..., appium:automationName: UIAutomator2, appium:deviceName: emulator-5554, appium:systemPort: 8201, platformName: ANDROID}]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.SessionNotCreatedException: Could not start a new session. Response code 500. Message: The application at '/Users/parumohan/Users/parumohan/eclipse-workspace/EcommerceMobileHub/src/test/resources/General-Store.apk' does not exist or is not accessible 
+Host info: host: 'MacBook-Pro.local', ip: 'fe80:0:0:0:cc9:a671:c4d:2258%en0'
+Build info: version: '4.54.0', revision: 'f37502c'
+System info: os.name: 'Mac OS X', os.arch: 'aarch64', os.version: '26.6.2', java.version: '25.0.4.1'
+Driver info: io.appium.java_client.android.AndroidDriver
+Command: [null, newSession {capabilities=[Capabilities {appium:app: Users/parumohan/eclipse-wor..., appium:automationName: UIAutomator2, appium:deviceName: emulator-5554, appium:systemPort: 8201, platformName: ANDROID}]}]
+Capabilities {appium:app: Users/parumohan/eclipse-wor..., appium:automationName: UIAutomator2, appium:deviceName: emulator-5554, appium:systemPort: 8201, platformName: ANDROID}
+at org.openqa.selenium.remote.ProtocolHandshake.createSession(ProtocolHandshake.java:115)
+at org.openqa.selenium.remote.ProtocolHandshake.createSession(ProtocolHandshake.java:76)
+at org.openqa.selenium.remote.ProtocolHandshake.createSession(ProtocolHandshake.java:62)
+at io.appium.java_client.remote.AppiumCommandExecutor.createSession(AppiumCommandExecutor.java:178)
+at io.appium.java_client.remote.AppiumCommandExecutor.execute(AppiumCommandExecutor.java:243)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:705)
+at io.appium.java_client.AppiumDriver.startSession(AppiumDriver.java:308)
+at org.openqa.selenium.remote.RemoteWebDriver.<init>(RemoteWebDriver.java:261)
+at org.openqa.selenium.remote.RemoteWebDriver.<init>(RemoteWebDriver.java:225)
+at io.appium.java_client.AppiumDriver.<init>(AppiumDriver.java:98)
+at io.appium.java_client.AppiumDriver.<init>(AppiumDriver.java:109)
+at io.appium.java_client.android.AndroidDriver.<init>(AndroidDriver.java:108)
+at testBase.BaseClass.ConfigureAppium(BaseClass.java:29)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
+at org.testng.internal.invokers.TestMethodWorker.invokeBeforeClassMethods(TestMethodWorker.java:188)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:545)
+at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:328)
+at org.testng.internal.thread.graph.TestNGFutureTask.run(TestNGFutureTask.java:22)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+at java.base/java.lang.Thread.run(Thread.java:1474)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.SessionNotCreatedException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ShopSelectingUnitedStatesTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.ShopSelectingUnitedStates@35cabb2a]" started-at="2026-12-01T12:35:43 MST" name="tearDown" finished-at="2026-12-01T12:35:43 MST" duration-ms="0" status="SKIP">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testCases.ShopSelectingUnitedStates -->
+      <class name="testCases.TermsAndConditions">
+        <test-method is-config="true" signature="ConfigureAppium(java.lang.String,java.lang.String)[pri:0, instance:testCases.TermsAndConditions@3a93b025]" started-at="2026-12-01T12:35:43 MST" name="ConfigureAppium" finished-at="2026-12-01T12:35:43 MST" duration-ms="160" status="FAIL">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[emulator-5554]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[8201]]>
+              </value>
+            </param>
+          </params>
+          <exception class="org.openqa.selenium.SessionNotCreatedException">
+            <message>
+              <![CDATA[Could not start a new session. Response code 500. Message: The application at '/Users/parumohan/Users/parumohan/eclipse-workspace/EcommerceMobileHub/src/test/resources/General-Store.apk' does not exist or is not accessible 
+Host info: host: 'MacBook-Pro.local', ip: 'fe80:0:0:0:cc9:a671:c4d:2258%en0'
+Build info: version: '4.54.0', revision: 'f37502c'
+System info: os.name: 'Mac OS X', os.arch: 'aarch64', os.version: '26.6.2', java.version: '25.0.4.1'
+Driver info: io.appium.java_client.android.AndroidDriver
+Command: [null, newSession {capabilities=[Capabilities {appium:app: Users/parumohan/eclipse-wor..., appium:automationName: UIAutomator2, appium:deviceName: emulator-5554, appium:systemPort: 8201, platformName: ANDROID}]}]
+Capabilities {appium:app: Users/parumohan/eclipse-wor..., appium:automationName: UIAutomator2, appium:deviceName: emulator-5554, appium:systemPort: 8201, platformName: ANDROID}]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.SessionNotCreatedException: Could not start a new session. Response code 500. Message: The application at '/Users/parumohan/Users/parumohan/eclipse-workspace/EcommerceMobileHub/src/test/resources/General-Store.apk' does not exist or is not accessible 
+Host info: host: 'MacBook-Pro.local', ip: 'fe80:0:0:0:cc9:a671:c4d:2258%en0'
+Build info: version: '4.54.0', revision: 'f37502c'
+System info: os.name: 'Mac OS X', os.arch: 'aarch64', os.version: '26.6.2', java.version: '25.0.4.1'
+Driver info: io.appium.java_client.android.AndroidDriver
+Command: [null, newSession {capabilities=[Capabilities {appium:app: Users/parumohan/eclipse-wor..., appium:automationName: UIAutomator2, appium:deviceName: emulator-5554, appium:systemPort: 8201, platformName: ANDROID}]}]
+Capabilities {appium:app: Users/parumohan/eclipse-wor..., appium:automationName: UIAutomator2, appium:deviceName: emulator-5554, appium:systemPort: 8201, platformName: ANDROID}
+at org.openqa.selenium.remote.ProtocolHandshake.createSession(ProtocolHandshake.java:115)
+at org.openqa.selenium.remote.ProtocolHandshake.createSession(ProtocolHandshake.java:76)
+at org.openqa.selenium.remote.ProtocolHandshake.createSession(ProtocolHandshake.java:62)
+at io.appium.java_client.remote.AppiumCommandExecutor.createSession(AppiumCommandExecutor.java:178)
+at io.appium.java_client.remote.AppiumCommandExecutor.execute(AppiumCommandExecutor.java:243)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:705)
+at io.appium.java_client.AppiumDriver.startSession(AppiumDriver.java:308)
+at org.openqa.selenium.remote.RemoteWebDriver.<init>(RemoteWebDriver.java:261)
+at org.openqa.selenium.remote.RemoteWebDriver.<init>(RemoteWebDriver.java:225)
+at io.appium.java_client.AppiumDriver.<init>(AppiumDriver.java:98)
+at io.appium.java_client.AppiumDriver.<init>(AppiumDriver.java:109)
+at io.appium.java_client.android.AndroidDriver.<init>(AndroidDriver.java:108)
+at testBase.BaseClass.ConfigureAppium(BaseClass.java:29)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
+at org.testng.internal.invokers.TestMethodWorker.invokeBeforeClassMethods(TestMethodWorker.java:188)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:545)
+at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:328)
+at org.testng.internal.thread.graph.TestNGFutureTask.run(TestNGFutureTask.java:22)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+at java.base/java.lang.Thread.run(Thread.java:1474)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.SessionNotCreatedException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ConfigureAppium -->
+        <test-method signature="TermsAndConditionsTest()[pri:0, instance:testCases.TermsAndConditions@3a93b025]" started-at="2026-12-01T12:35:43 MST" name="TermsAndConditionsTest" finished-at="2026-12-01T12:35:43 MST" duration-ms="0" status="SKIP">
+          <exception class="org.openqa.selenium.SessionNotCreatedException">
+            <message>
+              <![CDATA[Could not start a new session. Response code 500. Message: The application at '/Users/parumohan/Users/parumohan/eclipse-workspace/EcommerceMobileHub/src/test/resources/General-Store.apk' does not exist or is not accessible 
+Host info: host: 'MacBook-Pro.local', ip: 'fe80:0:0:0:cc9:a671:c4d:2258%en0'
+Build info: version: '4.54.0', revision: 'f37502c'
+System info: os.name: 'Mac OS X', os.arch: 'aarch64', os.version: '26.6.2', java.version: '25.0.4.1'
+Driver info: io.appium.java_client.android.AndroidDriver
+Command: [null, newSession {capabilities=[Capabilities {appium:app: Users/parumohan/eclipse-wor..., appium:automationName: UIAutomator2, appium:deviceName: emulator-5554, appium:systemPort: 8201, platformName: ANDROID}]}]
+Capabilities {appium:app: Users/parumohan/eclipse-wor..., appium:automationName: UIAutomator2, appium:deviceName: emulator-5554, appium:systemPort: 8201, platformName: ANDROID}]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.SessionNotCreatedException: Could not start a new session. Response code 500. Message: The application at '/Users/parumohan/Users/parumohan/eclipse-workspace/EcommerceMobileHub/src/test/resources/General-Store.apk' does not exist or is not accessible 
+Host info: host: 'MacBook-Pro.local', ip: 'fe80:0:0:0:cc9:a671:c4d:2258%en0'
+Build info: version: '4.54.0', revision: 'f37502c'
+System info: os.name: 'Mac OS X', os.arch: 'aarch64', os.version: '26.6.2', java.version: '25.0.4.1'
+Driver info: io.appium.java_client.android.AndroidDriver
+Command: [null, newSession {capabilities=[Capabilities {appium:app: Users/parumohan/eclipse-wor..., appium:automationName: UIAutomator2, appium:deviceName: emulator-5554, appium:systemPort: 8201, platformName: ANDROID}]}]
+Capabilities {appium:app: Users/parumohan/eclipse-wor..., appium:automationName: UIAutomator2, appium:deviceName: emulator-5554, appium:systemPort: 8201, platformName: ANDROID}
+at org.openqa.selenium.remote.ProtocolHandshake.createSession(ProtocolHandshake.java:115)
+at org.openqa.selenium.remote.ProtocolHandshake.createSession(ProtocolHandshake.java:76)
+at org.openqa.selenium.remote.ProtocolHandshake.createSession(ProtocolHandshake.java:62)
+at io.appium.java_client.remote.AppiumCommandExecutor.createSession(AppiumCommandExecutor.java:178)
+at io.appium.java_client.remote.AppiumCommandExecutor.execute(AppiumCommandExecutor.java:243)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:705)
+at io.appium.java_client.AppiumDriver.startSession(AppiumDriver.java:308)
+at org.openqa.selenium.remote.RemoteWebDriver.<init>(RemoteWebDriver.java:261)
+at org.openqa.selenium.remote.RemoteWebDriver.<init>(RemoteWebDriver.java:225)
+at io.appium.java_client.AppiumDriver.<init>(AppiumDriver.java:98)
+at io.appium.java_client.AppiumDriver.<init>(AppiumDriver.java:109)
+at io.appium.java_client.android.AndroidDriver.<init>(AndroidDriver.java:108)
+at testBase.BaseClass.ConfigureAppium(BaseClass.java:29)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
+at org.testng.internal.invokers.TestMethodWorker.invokeBeforeClassMethods(TestMethodWorker.java:188)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:545)
+at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:328)
+at org.testng.internal.thread.graph.TestNGFutureTask.run(TestNGFutureTask.java:22)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+at java.base/java.lang.Thread.run(Thread.java:1474)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.SessionNotCreatedException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TermsAndConditionsTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.TermsAndConditions@3a93b025]" started-at="2026-12-01T12:35:43 MST" name="tearDown" finished-at="2026-12-01T12:35:43 MST" duration-ms="0" status="SKIP">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testCases.TermsAndConditions -->
+      <class name="testCases.LaunchApp">
+        <test-method is-config="true" signature="ConfigureAppium(java.lang.String,java.lang.String)[pri:0, instance:testCases.LaunchApp@38c6f217]" started-at="2026-12-01T12:35:43 MST" name="ConfigureAppium" finished-at="2026-12-01T12:35:43 MST" duration-ms="168" status="FAIL">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[emulator-5554]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[8201]]>
+              </value>
+            </param>
+          </params>
+          <exception class="org.openqa.selenium.SessionNotCreatedException">
+            <message>
+              <![CDATA[Could not start a new session. Response code 500. Message: The application at '/Users/parumohan/Users/parumohan/eclipse-workspace/EcommerceMobileHub/src/test/resources/General-Store.apk' does not exist or is not accessible 
+Host info: host: 'MacBook-Pro.local', ip: 'fe80:0:0:0:cc9:a671:c4d:2258%en0'
+Build info: version: '4.54.0', revision: 'f37502c'
+System info: os.name: 'Mac OS X', os.arch: 'aarch64', os.version: '26.6.2', java.version: '25.0.4.1'
+Driver info: io.appium.java_client.android.AndroidDriver
+Command: [null, newSession {capabilities=[Capabilities {appium:app: Users/parumohan/eclipse-wor..., appium:automationName: UIAutomator2, appium:deviceName: emulator-5554, appium:systemPort: 8201, platformName: ANDROID}]}]
+Capabilities {appium:app: Users/parumohan/eclipse-wor..., appium:automationName: UIAutomator2, appium:deviceName: emulator-5554, appium:systemPort: 8201, platformName: ANDROID}]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.SessionNotCreatedException: Could not start a new session. Response code 500. Message: The application at '/Users/parumohan/Users/parumohan/eclipse-workspace/EcommerceMobileHub/src/test/resources/General-Store.apk' does not exist or is not accessible 
+Host info: host: 'MacBook-Pro.local', ip: 'fe80:0:0:0:cc9:a671:c4d:2258%en0'
+Build info: version: '4.54.0', revision: 'f37502c'
+System info: os.name: 'Mac OS X', os.arch: 'aarch64', os.version: '26.6.2', java.version: '25.0.4.1'
+Driver info: io.appium.java_client.android.AndroidDriver
+Command: [null, newSession {capabilities=[Capabilities {appium:app: Users/parumohan/eclipse-wor..., appium:automationName: UIAutomator2, appium:deviceName: emulator-5554, appium:systemPort: 8201, platformName: ANDROID}]}]
+Capabilities {appium:app: Users/parumohan/eclipse-wor..., appium:automationName: UIAutomator2, appium:deviceName: emulator-5554, appium:systemPort: 8201, platformName: ANDROID}
+at org.openqa.selenium.remote.ProtocolHandshake.createSession(ProtocolHandshake.java:115)
+at org.openqa.selenium.remote.ProtocolHandshake.createSession(ProtocolHandshake.java:76)
+at org.openqa.selenium.remote.ProtocolHandshake.createSession(ProtocolHandshake.java:62)
+at io.appium.java_client.remote.AppiumCommandExecutor.createSession(AppiumCommandExecutor.java:178)
+at io.appium.java_client.remote.AppiumCommandExecutor.execute(AppiumCommandExecutor.java:243)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:705)
+at io.appium.java_client.AppiumDriver.startSession(AppiumDriver.java:308)
+at org.openqa.selenium.remote.RemoteWebDriver.<init>(RemoteWebDriver.java:261)
+at org.openqa.selenium.remote.RemoteWebDriver.<init>(RemoteWebDriver.java:225)
+at io.appium.java_client.AppiumDriver.<init>(AppiumDriver.java:98)
+at io.appium.java_client.AppiumDriver.<init>(AppiumDriver.java:109)
+at io.appium.java_client.android.AndroidDriver.<init>(AndroidDriver.java:108)
+at testBase.BaseClass.ConfigureAppium(BaseClass.java:29)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
+at org.testng.internal.invokers.TestMethodWorker.invokeBeforeClassMethods(TestMethodWorker.java:188)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:545)
+at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:328)
+at org.testng.internal.thread.graph.TestNGFutureTask.run(TestNGFutureTask.java:22)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+at java.base/java.lang.Thread.run(Thread.java:1474)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.SessionNotCreatedException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ConfigureAppium -->
+        <test-method signature="LaunchAppTest()[pri:0, instance:testCases.LaunchApp@38c6f217]" started-at="2026-12-01T12:35:43 MST" name="LaunchAppTest" finished-at="2026-12-01T12:35:43 MST" duration-ms="0" status="SKIP">
+          <exception class="org.openqa.selenium.SessionNotCreatedException">
+            <message>
+              <![CDATA[Could not start a new session. Response code 500. Message: The application at '/Users/parumohan/Users/parumohan/eclipse-workspace/EcommerceMobileHub/src/test/resources/General-Store.apk' does not exist or is not accessible 
+Host info: host: 'MacBook-Pro.local', ip: 'fe80:0:0:0:cc9:a671:c4d:2258%en0'
+Build info: version: '4.54.0', revision: 'f37502c'
+System info: os.name: 'Mac OS X', os.arch: 'aarch64', os.version: '26.6.2', java.version: '25.0.4.1'
+Driver info: io.appium.java_client.android.AndroidDriver
+Command: [null, newSession {capabilities=[Capabilities {appium:app: Users/parumohan/eclipse-wor..., appium:automationName: UIAutomator2, appium:deviceName: emulator-5554, appium:systemPort: 8201, platformName: ANDROID}]}]
+Capabilities {appium:app: Users/parumohan/eclipse-wor..., appium:automationName: UIAutomator2, appium:deviceName: emulator-5554, appium:systemPort: 8201, platformName: ANDROID}]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.SessionNotCreatedException: Could not start a new session. Response code 500. Message: The application at '/Users/parumohan/Users/parumohan/eclipse-workspace/EcommerceMobileHub/src/test/resources/General-Store.apk' does not exist or is not accessible 
+Host info: host: 'MacBook-Pro.local', ip: 'fe80:0:0:0:cc9:a671:c4d:2258%en0'
+Build info: version: '4.54.0', revision: 'f37502c'
+System info: os.name: 'Mac OS X', os.arch: 'aarch64', os.version: '26.6.2', java.version: '25.0.4.1'
+Driver info: io.appium.java_client.android.AndroidDriver
+Command: [null, newSession {capabilities=[Capabilities {appium:app: Users/parumohan/eclipse-wor..., appium:automationName: UIAutomator2, appium:deviceName: emulator-5554, appium:systemPort: 8201, platformName: ANDROID}]}]
+Capabilities {appium:app: Users/parumohan/eclipse-wor..., appium:automationName: UIAutomator2, appium:deviceName: emulator-5554, appium:systemPort: 8201, platformName: ANDROID}
+at org.openqa.selenium.remote.ProtocolHandshake.createSession(ProtocolHandshake.java:115)
+at org.openqa.selenium.remote.ProtocolHandshake.createSession(ProtocolHandshake.java:76)
+at org.openqa.selenium.remote.ProtocolHandshake.createSession(ProtocolHandshake.java:62)
+at io.appium.java_client.remote.AppiumCommandExecutor.createSession(AppiumCommandExecutor.java:178)
+at io.appium.java_client.remote.AppiumCommandExecutor.execute(AppiumCommandExecutor.java:243)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:705)
+at io.appium.java_client.AppiumDriver.startSession(AppiumDriver.java:308)
+at org.openqa.selenium.remote.RemoteWebDriver.<init>(RemoteWebDriver.java:261)
+at org.openqa.selenium.remote.RemoteWebDriver.<init>(RemoteWebDriver.java:225)
+at io.appium.java_client.AppiumDriver.<init>(AppiumDriver.java:98)
+at io.appium.java_client.AppiumDriver.<init>(AppiumDriver.java:109)
+at io.appium.java_client.android.AndroidDriver.<init>(AndroidDriver.java:108)
+at testBase.BaseClass.ConfigureAppium(BaseClass.java:29)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
+at org.testng.internal.invokers.TestMethodWorker.invokeBeforeClassMethods(TestMethodWorker.java:188)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:545)
+at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:328)
+at org.testng.internal.thread.graph.TestNGFutureTask.run(TestNGFutureTask.java:22)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+at java.base/java.lang.Thread.run(Thread.java:1474)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.SessionNotCreatedException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- LaunchAppTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.LaunchApp@38c6f217]" started-at="2026-12-01T12:35:43 MST" name="tearDown" finished-at="2026-12-01T12:35:43 MST" duration-ms="0" status="SKIP">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testCases.LaunchApp -->
+      <class name="testCases.AddToCart">
+        <test-method is-config="true" signature="ConfigureAppium(java.lang.String,java.lang.String)[pri:0, instance:testCases.AddToCart@79e2c065]" started-at="2026-12-01T12:35:43 MST" name="ConfigureAppium" finished-at="2026-12-01T12:35:43 MST" duration-ms="162" status="FAIL">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[emulator-5554]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[8201]]>
+              </value>
+            </param>
+          </params>
+          <exception class="org.openqa.selenium.SessionNotCreatedException">
+            <message>
+              <![CDATA[Could not start a new session. Response code 500. Message: The application at '/Users/parumohan/Users/parumohan/eclipse-workspace/EcommerceMobileHub/src/test/resources/General-Store.apk' does not exist or is not accessible 
+Host info: host: 'MacBook-Pro.local', ip: 'fe80:0:0:0:cc9:a671:c4d:2258%en0'
+Build info: version: '4.54.0', revision: 'f37502c'
+System info: os.name: 'Mac OS X', os.arch: 'aarch64', os.version: '26.6.2', java.version: '25.0.4.1'
+Driver info: io.appium.java_client.android.AndroidDriver
+Command: [null, newSession {capabilities=[Capabilities {appium:app: Users/parumohan/eclipse-wor..., appium:automationName: UIAutomator2, appium:deviceName: emulator-5554, appium:systemPort: 8201, platformName: ANDROID}]}]
+Capabilities {appium:app: Users/parumohan/eclipse-wor..., appium:automationName: UIAutomator2, appium:deviceName: emulator-5554, appium:systemPort: 8201, platformName: ANDROID}]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.SessionNotCreatedException: Could not start a new session. Response code 500. Message: The application at '/Users/parumohan/Users/parumohan/eclipse-workspace/EcommerceMobileHub/src/test/resources/General-Store.apk' does not exist or is not accessible 
+Host info: host: 'MacBook-Pro.local', ip: 'fe80:0:0:0:cc9:a671:c4d:2258%en0'
+Build info: version: '4.54.0', revision: 'f37502c'
+System info: os.name: 'Mac OS X', os.arch: 'aarch64', os.version: '26.6.2', java.version: '25.0.4.1'
+Driver info: io.appium.java_client.android.AndroidDriver
+Command: [null, newSession {capabilities=[Capabilities {appium:app: Users/parumohan/eclipse-wor..., appium:automationName: UIAutomator2, appium:deviceName: emulator-5554, appium:systemPort: 8201, platformName: ANDROID}]}]
+Capabilities {appium:app: Users/parumohan/eclipse-wor..., appium:automationName: UIAutomator2, appium:deviceName: emulator-5554, appium:systemPort: 8201, platformName: ANDROID}
+at org.openqa.selenium.remote.ProtocolHandshake.createSession(ProtocolHandshake.java:115)
+at org.openqa.selenium.remote.ProtocolHandshake.createSession(ProtocolHandshake.java:76)
+at org.openqa.selenium.remote.ProtocolHandshake.createSession(ProtocolHandshake.java:62)
+at io.appium.java_client.remote.AppiumCommandExecutor.createSession(AppiumCommandExecutor.java:178)
+at io.appium.java_client.remote.AppiumCommandExecutor.execute(AppiumCommandExecutor.java:243)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:705)
+at io.appium.java_client.AppiumDriver.startSession(AppiumDriver.java:308)
+at org.openqa.selenium.remote.RemoteWebDriver.<init>(RemoteWebDriver.java:261)
+at org.openqa.selenium.remote.RemoteWebDriver.<init>(RemoteWebDriver.java:225)
+at io.appium.java_client.AppiumDriver.<init>(AppiumDriver.java:98)
+at io.appium.java_client.AppiumDriver.<init>(AppiumDriver.java:109)
+at io.appium.java_client.android.AndroidDriver.<init>(AndroidDriver.java:108)
+at testBase.BaseClass.ConfigureAppium(BaseClass.java:29)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
+at org.testng.internal.invokers.TestMethodWorker.invokeBeforeClassMethods(TestMethodWorker.java:188)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:545)
+at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:328)
+at org.testng.internal.thread.graph.TestNGFutureTask.run(TestNGFutureTask.java:22)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+at java.base/java.lang.Thread.run(Thread.java:1474)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.SessionNotCreatedException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ConfigureAppium -->
+        <test-method signature="AddToCartTest()[pri:0, instance:testCases.AddToCart@79e2c065]" started-at="2026-12-01T12:35:43 MST" name="AddToCartTest" finished-at="2026-12-01T12:35:43 MST" duration-ms="0" status="SKIP">
+          <exception class="org.openqa.selenium.SessionNotCreatedException">
+            <message>
+              <![CDATA[Could not start a new session. Response code 500. Message: The application at '/Users/parumohan/Users/parumohan/eclipse-workspace/EcommerceMobileHub/src/test/resources/General-Store.apk' does not exist or is not accessible 
+Host info: host: 'MacBook-Pro.local', ip: 'fe80:0:0:0:cc9:a671:c4d:2258%en0'
+Build info: version: '4.54.0', revision: 'f37502c'
+System info: os.name: 'Mac OS X', os.arch: 'aarch64', os.version: '26.6.2', java.version: '25.0.4.1'
+Driver info: io.appium.java_client.android.AndroidDriver
+Command: [null, newSession {capabilities=[Capabilities {appium:app: Users/parumohan/eclipse-wor..., appium:automationName: UIAutomator2, appium:deviceName: emulator-5554, appium:systemPort: 8201, platformName: ANDROID}]}]
+Capabilities {appium:app: Users/parumohan/eclipse-wor..., appium:automationName: UIAutomator2, appium:deviceName: emulator-5554, appium:systemPort: 8201, platformName: ANDROID}]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.SessionNotCreatedException: Could not start a new session. Response code 500. Message: The application at '/Users/parumohan/Users/parumohan/eclipse-workspace/EcommerceMobileHub/src/test/resources/General-Store.apk' does not exist or is not accessible 
+Host info: host: 'MacBook-Pro.local', ip: 'fe80:0:0:0:cc9:a671:c4d:2258%en0'
+Build info: version: '4.54.0', revision: 'f37502c'
+System info: os.name: 'Mac OS X', os.arch: 'aarch64', os.version: '26.6.2', java.version: '25.0.4.1'
+Driver info: io.appium.java_client.android.AndroidDriver
+Command: [null, newSession {capabilities=[Capabilities {appium:app: Users/parumohan/eclipse-wor..., appium:automationName: UIAutomator2, appium:deviceName: emulator-5554, appium:systemPort: 8201, platformName: ANDROID}]}]
+Capabilities {appium:app: Users/parumohan/eclipse-wor..., appium:automationName: UIAutomator2, appium:deviceName: emulator-5554, appium:systemPort: 8201, platformName: ANDROID}
+at org.openqa.selenium.remote.ProtocolHandshake.createSession(ProtocolHandshake.java:115)
+at org.openqa.selenium.remote.ProtocolHandshake.createSession(ProtocolHandshake.java:76)
+at org.openqa.selenium.remote.ProtocolHandshake.createSession(ProtocolHandshake.java:62)
+at io.appium.java_client.remote.AppiumCommandExecutor.createSession(AppiumCommandExecutor.java:178)
+at io.appium.java_client.remote.AppiumCommandExecutor.execute(AppiumCommandExecutor.java:243)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:705)
+at io.appium.java_client.AppiumDriver.startSession(AppiumDriver.java:308)
+at org.openqa.selenium.remote.RemoteWebDriver.<init>(RemoteWebDriver.java:261)
+at org.openqa.selenium.remote.RemoteWebDriver.<init>(RemoteWebDriver.java:225)
+at io.appium.java_client.AppiumDriver.<init>(AppiumDriver.java:98)
+at io.appium.java_client.AppiumDriver.<init>(AppiumDriver.java:109)
+at io.appium.java_client.android.AndroidDriver.<init>(AndroidDriver.java:108)
+at testBase.BaseClass.ConfigureAppium(BaseClass.java:29)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
+at org.testng.internal.invokers.TestMethodWorker.invokeBeforeClassMethods(TestMethodWorker.java:188)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:545)
+at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:328)
+at org.testng.internal.thread.graph.TestNGFutureTask.run(TestNGFutureTask.java:22)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+at java.base/java.lang.Thread.run(Thread.java:1474)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.SessionNotCreatedException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- AddToCartTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.AddToCart@79e2c065]" started-at="2026-12-01T12:35:43 MST" name="tearDown" finished-at="2026-12-01T12:35:43 MST" duration-ms="0" status="SKIP">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testCases.AddToCart -->
+      <class name="testCases.ValidateToastMessage">
+        <test-method is-config="true" signature="ConfigureAppium(java.lang.String,java.lang.String)[pri:0, instance:testCases.ValidateToastMessage@7e07db1f]" started-at="2026-12-01T12:35:43 MST" name="ConfigureAppium" finished-at="2026-12-01T12:35:43 MST" duration-ms="153" status="FAIL">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[emulator-5554]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[8201]]>
+              </value>
+            </param>
+          </params>
+          <exception class="org.openqa.selenium.SessionNotCreatedException">
+            <message>
+              <![CDATA[Could not start a new session. Response code 500. Message: The application at '/Users/parumohan/Users/parumohan/eclipse-workspace/EcommerceMobileHub/src/test/resources/General-Store.apk' does not exist or is not accessible 
+Host info: host: 'MacBook-Pro.local', ip: 'fe80:0:0:0:cc9:a671:c4d:2258%en0'
+Build info: version: '4.54.0', revision: 'f37502c'
+System info: os.name: 'Mac OS X', os.arch: 'aarch64', os.version: '26.6.2', java.version: '25.0.4.1'
+Driver info: io.appium.java_client.android.AndroidDriver
+Command: [null, newSession {capabilities=[Capabilities {appium:app: Users/parumohan/eclipse-wor..., appium:automationName: UIAutomator2, appium:deviceName: emulator-5554, appium:systemPort: 8201, platformName: ANDROID}]}]
+Capabilities {appium:app: Users/parumohan/eclipse-wor..., appium:automationName: UIAutomator2, appium:deviceName: emulator-5554, appium:systemPort: 8201, platformName: ANDROID}]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.SessionNotCreatedException: Could not start a new session. Response code 500. Message: The application at '/Users/parumohan/Users/parumohan/eclipse-workspace/EcommerceMobileHub/src/test/resources/General-Store.apk' does not exist or is not accessible 
+Host info: host: 'MacBook-Pro.local', ip: 'fe80:0:0:0:cc9:a671:c4d:2258%en0'
+Build info: version: '4.54.0', revision: 'f37502c'
+System info: os.name: 'Mac OS X', os.arch: 'aarch64', os.version: '26.6.2', java.version: '25.0.4.1'
+Driver info: io.appium.java_client.android.AndroidDriver
+Command: [null, newSession {capabilities=[Capabilities {appium:app: Users/parumohan/eclipse-wor..., appium:automationName: UIAutomator2, appium:deviceName: emulator-5554, appium:systemPort: 8201, platformName: ANDROID}]}]
+Capabilities {appium:app: Users/parumohan/eclipse-wor..., appium:automationName: UIAutomator2, appium:deviceName: emulator-5554, appium:systemPort: 8201, platformName: ANDROID}
+at org.openqa.selenium.remote.ProtocolHandshake.createSession(ProtocolHandshake.java:115)
+at org.openqa.selenium.remote.ProtocolHandshake.createSession(ProtocolHandshake.java:76)
+at org.openqa.selenium.remote.ProtocolHandshake.createSession(ProtocolHandshake.java:62)
+at io.appium.java_client.remote.AppiumCommandExecutor.createSession(AppiumCommandExecutor.java:178)
+at io.appium.java_client.remote.AppiumCommandExecutor.execute(AppiumCommandExecutor.java:243)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:705)
+at io.appium.java_client.AppiumDriver.startSession(AppiumDriver.java:308)
+at org.openqa.selenium.remote.RemoteWebDriver.<init>(RemoteWebDriver.java:261)
+at org.openqa.selenium.remote.RemoteWebDriver.<init>(RemoteWebDriver.java:225)
+at io.appium.java_client.AppiumDriver.<init>(AppiumDriver.java:98)
+at io.appium.java_client.AppiumDriver.<init>(AppiumDriver.java:109)
+at io.appium.java_client.android.AndroidDriver.<init>(AndroidDriver.java:108)
+at testBase.BaseClass.ConfigureAppium(BaseClass.java:29)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
+at org.testng.internal.invokers.TestMethodWorker.invokeBeforeClassMethods(TestMethodWorker.java:188)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:545)
+at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:328)
+at org.testng.internal.thread.graph.TestNGFutureTask.run(TestNGFutureTask.java:22)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+at java.base/java.lang.Thread.run(Thread.java:1474)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.SessionNotCreatedException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ConfigureAppium -->
+        <test-method signature="ValidateToastMessageTest()[pri:0, instance:testCases.ValidateToastMessage@7e07db1f]" started-at="2026-12-01T12:35:43 MST" name="ValidateToastMessageTest" finished-at="2026-12-01T12:35:43 MST" duration-ms="0" status="SKIP">
+          <exception class="org.openqa.selenium.SessionNotCreatedException">
+            <message>
+              <![CDATA[Could not start a new session. Response code 500. Message: The application at '/Users/parumohan/Users/parumohan/eclipse-workspace/EcommerceMobileHub/src/test/resources/General-Store.apk' does not exist or is not accessible 
+Host info: host: 'MacBook-Pro.local', ip: 'fe80:0:0:0:cc9:a671:c4d:2258%en0'
+Build info: version: '4.54.0', revision: 'f37502c'
+System info: os.name: 'Mac OS X', os.arch: 'aarch64', os.version: '26.6.2', java.version: '25.0.4.1'
+Driver info: io.appium.java_client.android.AndroidDriver
+Command: [null, newSession {capabilities=[Capabilities {appium:app: Users/parumohan/eclipse-wor..., appium:automationName: UIAutomator2, appium:deviceName: emulator-5554, appium:systemPort: 8201, platformName: ANDROID}]}]
+Capabilities {appium:app: Users/parumohan/eclipse-wor..., appium:automationName: UIAutomator2, appium:deviceName: emulator-5554, appium:systemPort: 8201, platformName: ANDROID}]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.SessionNotCreatedException: Could not start a new session. Response code 500. Message: The application at '/Users/parumohan/Users/parumohan/eclipse-workspace/EcommerceMobileHub/src/test/resources/General-Store.apk' does not exist or is not accessible 
+Host info: host: 'MacBook-Pro.local', ip: 'fe80:0:0:0:cc9:a671:c4d:2258%en0'
+Build info: version: '4.54.0', revision: 'f37502c'
+System info: os.name: 'Mac OS X', os.arch: 'aarch64', os.version: '26.6.2', java.version: '25.0.4.1'
+Driver info: io.appium.java_client.android.AndroidDriver
+Command: [null, newSession {capabilities=[Capabilities {appium:app: Users/parumohan/eclipse-wor..., appium:automationName: UIAutomator2, appium:deviceName: emulator-5554, appium:systemPort: 8201, platformName: ANDROID}]}]
+Capabilities {appium:app: Users/parumohan/eclipse-wor..., appium:automationName: UIAutomator2, appium:deviceName: emulator-5554, appium:systemPort: 8201, platformName: ANDROID}
+at org.openqa.selenium.remote.ProtocolHandshake.createSession(ProtocolHandshake.java:115)
+at org.openqa.selenium.remote.ProtocolHandshake.createSession(ProtocolHandshake.java:76)
+at org.openqa.selenium.remote.ProtocolHandshake.createSession(ProtocolHandshake.java:62)
+at io.appium.java_client.remote.AppiumCommandExecutor.createSession(AppiumCommandExecutor.java:178)
+at io.appium.java_client.remote.AppiumCommandExecutor.execute(AppiumCommandExecutor.java:243)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:705)
+at io.appium.java_client.AppiumDriver.startSession(AppiumDriver.java:308)
+at org.openqa.selenium.remote.RemoteWebDriver.<init>(RemoteWebDriver.java:261)
+at org.openqa.selenium.remote.RemoteWebDriver.<init>(RemoteWebDriver.java:225)
+at io.appium.java_client.AppiumDriver.<init>(AppiumDriver.java:98)
+at io.appium.java_client.AppiumDriver.<init>(AppiumDriver.java:109)
+at io.appium.java_client.android.AndroidDriver.<init>(AndroidDriver.java:108)
+at testBase.BaseClass.ConfigureAppium(BaseClass.java:29)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
+at org.testng.internal.invokers.TestMethodWorker.invokeBeforeClassMethods(TestMethodWorker.java:188)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:545)
+at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:328)
+at org.testng.internal.thread.graph.TestNGFutureTask.run(TestNGFutureTask.java:22)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+at java.base/java.lang.Thread.run(Thread.java:1474)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.SessionNotCreatedException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ValidateToastMessageTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.ValidateToastMessage@7e07db1f]" started-at="2026-12-01T12:35:43 MST" name="tearDown" finished-at="2026-12-01T12:35:43 MST" duration-ms="0" status="SKIP">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testCases.ValidateToastMessage -->
+      <class name="testCases.LetsShop">
+        <test-method is-config="true" signature="ConfigureAppium(java.lang.String,java.lang.String)[pri:0, instance:testCases.LetsShop@478190fc]" started-at="2026-12-01T12:35:43 MST" name="ConfigureAppium" finished-at="2026-12-01T12:35:43 MST" duration-ms="168" status="FAIL">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[emulator-5554]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[8201]]>
+              </value>
+            </param>
+          </params>
+          <exception class="org.openqa.selenium.SessionNotCreatedException">
+            <message>
+              <![CDATA[Could not start a new session. Response code 500. Message: The application at '/Users/parumohan/Users/parumohan/eclipse-workspace/EcommerceMobileHub/src/test/resources/General-Store.apk' does not exist or is not accessible 
+Host info: host: 'MacBook-Pro.local', ip: 'fe80:0:0:0:cc9:a671:c4d:2258%en0'
+Build info: version: '4.54.0', revision: 'f37502c'
+System info: os.name: 'Mac OS X', os.arch: 'aarch64', os.version: '26.6.2', java.version: '25.0.4.1'
+Driver info: io.appium.java_client.android.AndroidDriver
+Command: [null, newSession {capabilities=[Capabilities {appium:app: Users/parumohan/eclipse-wor..., appium:automationName: UIAutomator2, appium:deviceName: emulator-5554, appium:systemPort: 8201, platformName: ANDROID}]}]
+Capabilities {appium:app: Users/parumohan/eclipse-wor..., appium:automationName: UIAutomator2, appium:deviceName: emulator-5554, appium:systemPort: 8201, platformName: ANDROID}]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.SessionNotCreatedException: Could not start a new session. Response code 500. Message: The application at '/Users/parumohan/Users/parumohan/eclipse-workspace/EcommerceMobileHub/src/test/resources/General-Store.apk' does not exist or is not accessible 
+Host info: host: 'MacBook-Pro.local', ip: 'fe80:0:0:0:cc9:a671:c4d:2258%en0'
+Build info: version: '4.54.0', revision: 'f37502c'
+System info: os.name: 'Mac OS X', os.arch: 'aarch64', os.version: '26.6.2', java.version: '25.0.4.1'
+Driver info: io.appium.java_client.android.AndroidDriver
+Command: [null, newSession {capabilities=[Capabilities {appium:app: Users/parumohan/eclipse-wor..., appium:automationName: UIAutomator2, appium:deviceName: emulator-5554, appium:systemPort: 8201, platformName: ANDROID}]}]
+Capabilities {appium:app: Users/parumohan/eclipse-wor..., appium:automationName: UIAutomator2, appium:deviceName: emulator-5554, appium:systemPort: 8201, platformName: ANDROID}
+at org.openqa.selenium.remote.ProtocolHandshake.createSession(ProtocolHandshake.java:115)
+at org.openqa.selenium.remote.ProtocolHandshake.createSession(ProtocolHandshake.java:76)
+at org.openqa.selenium.remote.ProtocolHandshake.createSession(ProtocolHandshake.java:62)
+at io.appium.java_client.remote.AppiumCommandExecutor.createSession(AppiumCommandExecutor.java:178)
+at io.appium.java_client.remote.AppiumCommandExecutor.execute(AppiumCommandExecutor.java:243)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:705)
+at io.appium.java_client.AppiumDriver.startSession(AppiumDriver.java:308)
+at org.openqa.selenium.remote.RemoteWebDriver.<init>(RemoteWebDriver.java:261)
+at org.openqa.selenium.remote.RemoteWebDriver.<init>(RemoteWebDriver.java:225)
+at io.appium.java_client.AppiumDriver.<init>(AppiumDriver.java:98)
+at io.appium.java_client.AppiumDriver.<init>(AppiumDriver.java:109)
+at io.appium.java_client.android.AndroidDriver.<init>(AndroidDriver.java:108)
+at testBase.BaseClass.ConfigureAppium(BaseClass.java:29)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
+at org.testng.internal.invokers.TestMethodWorker.invokeBeforeClassMethods(TestMethodWorker.java:188)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:545)
+at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:328)
+at org.testng.internal.thread.graph.TestNGFutureTask.run(TestNGFutureTask.java:22)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+at java.base/java.lang.Thread.run(Thread.java:1474)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.SessionNotCreatedException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ConfigureAppium -->
+        <test-method signature="LetsShopTest()[pri:0, instance:testCases.LetsShop@478190fc]" started-at="2026-12-01T12:35:43 MST" name="LetsShopTest" finished-at="2026-12-01T12:35:43 MST" duration-ms="0" status="SKIP">
+          <exception class="org.openqa.selenium.SessionNotCreatedException">
+            <message>
+              <![CDATA[Could not start a new session. Response code 500. Message: The application at '/Users/parumohan/Users/parumohan/eclipse-workspace/EcommerceMobileHub/src/test/resources/General-Store.apk' does not exist or is not accessible 
+Host info: host: 'MacBook-Pro.local', ip: 'fe80:0:0:0:cc9:a671:c4d:2258%en0'
+Build info: version: '4.54.0', revision: 'f37502c'
+System info: os.name: 'Mac OS X', os.arch: 'aarch64', os.version: '26.6.2', java.version: '25.0.4.1'
+Driver info: io.appium.java_client.android.AndroidDriver
+Command: [null, newSession {capabilities=[Capabilities {appium:app: Users/parumohan/eclipse-wor..., appium:automationName: UIAutomator2, appium:deviceName: emulator-5554, appium:systemPort: 8201, platformName: ANDROID}]}]
+Capabilities {appium:app: Users/parumohan/eclipse-wor..., appium:automationName: UIAutomator2, appium:deviceName: emulator-5554, appium:systemPort: 8201, platformName: ANDROID}]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.SessionNotCreatedException: Could not start a new session. Response code 500. Message: The application at '/Users/parumohan/Users/parumohan/eclipse-workspace/EcommerceMobileHub/src/test/resources/General-Store.apk' does not exist or is not accessible 
+Host info: host: 'MacBook-Pro.local', ip: 'fe80:0:0:0:cc9:a671:c4d:2258%en0'
+Build info: version: '4.54.0', revision: 'f37502c'
+System info: os.name: 'Mac OS X', os.arch: 'aarch64', os.version: '26.6.2', java.version: '25.0.4.1'
+Driver info: io.appium.java_client.android.AndroidDriver
+Command: [null, newSession {capabilities=[Capabilities {appium:app: Users/parumohan/eclipse-wor..., appium:automationName: UIAutomator2, appium:deviceName: emulator-5554, appium:systemPort: 8201, platformName: ANDROID}]}]
+Capabilities {appium:app: Users/parumohan/eclipse-wor..., appium:automationName: UIAutomator2, appium:deviceName: emulator-5554, appium:systemPort: 8201, platformName: ANDROID}
+at org.openqa.selenium.remote.ProtocolHandshake.createSession(ProtocolHandshake.java:115)
+at org.openqa.selenium.remote.ProtocolHandshake.createSession(ProtocolHandshake.java:76)
+at org.openqa.selenium.remote.ProtocolHandshake.createSession(ProtocolHandshake.java:62)
+at io.appium.java_client.remote.AppiumCommandExecutor.createSession(AppiumCommandExecutor.java:178)
+at io.appium.java_client.remote.AppiumCommandExecutor.execute(AppiumCommandExecutor.java:243)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:705)
+at io.appium.java_client.AppiumDriver.startSession(AppiumDriver.java:308)
+at org.openqa.selenium.remote.RemoteWebDriver.<init>(RemoteWebDriver.java:261)
+at org.openqa.selenium.remote.RemoteWebDriver.<init>(RemoteWebDriver.java:225)
+at io.appium.java_client.AppiumDriver.<init>(AppiumDriver.java:98)
+at io.appium.java_client.AppiumDriver.<init>(AppiumDriver.java:109)
+at io.appium.java_client.android.AndroidDriver.<init>(AndroidDriver.java:108)
+at testBase.BaseClass.ConfigureAppium(BaseClass.java:29)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
+at org.testng.internal.invokers.TestMethodWorker.invokeBeforeClassMethods(TestMethodWorker.java:188)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:545)
+at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:328)
+at org.testng.internal.thread.graph.TestNGFutureTask.run(TestNGFutureTask.java:22)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+at java.base/java.lang.Thread.run(Thread.java:1474)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.SessionNotCreatedException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- LetsShopTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.LetsShop@478190fc]" started-at="2026-12-01T12:35:43 MST" name="tearDown" finished-at="2026-12-01T12:35:43 MST" duration-ms="0" status="SKIP">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testCases.LetsShop -->
+    </test> <!-- AndroidDevice2Test -->
+  </suite> <!-- Suite -->
+</testng-results>
