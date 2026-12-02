@@ -37,7 +37,7 @@ public class ProductPage extends BasePage {
 
 		for (int i = 0; i < items.size(); i++) {
 			String productName = items.get(i).getText();
-			if (productName.equalsIgnoreCase("Jordan 6 Rings")) {
+			if (productName.equalsIgnoreCase("Air Jordan 9 Retro")) {
 				addToCartButtons.get(i).click();
 				break; // stop after clicking once
 			}
